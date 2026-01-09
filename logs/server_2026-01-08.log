@@ -1,0 +1,1088 @@
+[09:14:53] ============================================================
+[09:14:53]                   MULTI-INDEX DATA SERVER                   
+[09:14:53]             NIFTY + SENSEX | Current + Next Week            
+[09:14:53] ============================================================
+[09:14:53] Loaded 177046 tokens
+[09:14:53] ------------------------------------------------------------
+[09:14:53] NIFTY SETUP
+[09:14:53] ------------------------------------------------------------
+[09:14:53] NIFTY Spot: 26106.5, ATM: 26100
+[09:14:53] NIFTY Expiries: Current=13JAN2026, Next=20JAN2026
+[09:14:53] NIFTY Current: 31 CE + 31 PE
+[09:14:53] NIFTY Next: 31 CE + 31 PE
+[09:14:53] NIFTY Futures: NIFTY27JAN26FUT (49229)
+[09:14:53] ------------------------------------------------------------
+[09:14:53] SENSEX SETUP
+[09:14:53] ------------------------------------------------------------
+[09:14:54] SENSEX Spot: 84778.02, ATM: 84800
+[09:14:54] SENSEX Expiries: Current=08JAN2026, Next=15JAN2026
+[09:14:54] SENSEX Current: 21 CE + 21 PE
+[09:14:54] SENSEX Next: 21 CE + 21 PE
+[09:14:54] SENSEX Futures: SENSEX26JANFUT (1143697)
+[09:14:54] ------------------------------------------------------------
+[09:14:54] BUILDING TOKEN MAPS
+[09:14:54] ------------------------------------------------------------
+[09:14:54] Special tokens: 4, Option tokens: 208
+[09:14:54] Total WebSocket tokens: 212
+[09:14:54]   NFO (NIFTY): 125
+[09:14:54]   BFO (SENSEX): 85
+[09:14:54]   NSE Spot: 1
+[09:14:54]   BSE Spot: 1
+[09:14:54] ------------------------------------------------------------
+[09:14:54] Starting WebSocket...
+[09:14:54] [WS] Connected!
+[09:14:54] [WS] Subscribed 125 NFO tokens (NIFTY)
+[09:14:54] [WS] Subscribed 85 BFO tokens (SENSEX)
+[09:14:54] [WS] Subscribed NIFTY Spot
+[09:14:54] [WS] Subscribed SENSEX Spot
+[09:14:57] Starting IV Fetch thread (Parallel)...
+[09:14:57] [IV Fetch] Thread started - Parallel fetch every 3s
+[09:14:57] ============================================================
+[09:14:57] [IV Fetch] Expiries: NIFTY=13JAN2026/20JAN2026, SENSEX=08JAN2026/15JAN2026
+[09:14:57]            SERVER RUNNING: http://127.0.0.1:1212            
+[09:14:57] ============================================================
+[09:14:57] BACKWARD COMPATIBLE ENDPOINTS (NIFTY Current):
+[09:14:57]   /spot         - NIFTY spot
+[09:14:57]   /futures      - NIFTY futures + depth
+[09:14:57]   /options      - NIFTY current options
+[09:14:57]   /greeks       - NIFTY current Greeks
+[09:14:57]   /tick         - Latest tick (for Order Flow)
+[09:14:57]   /meta         - NIFTY current meta
+[09:14:57] 
+[09:14:57] NEW MULTI-INDEX ENDPOINTS:
+[09:14:57]   /nifty/spot, /nifty/current/options, /nifty/next/options
+[09:14:57]   /sensex/spot, /sensex/current/options, /sensex/next/options
+[09:14:57]   /all_meta     - All indices/expiries meta
+[09:14:57]   /all          - Complete data store
+[09:14:57] ============================================================
+[09:14:57] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:15:27] [IV Fetch] Resumed - Market data available
+[09:15:30] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:16:00] [IV Fetch] Resumed - Market data available
+[09:16:04] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:16:34] [IV Fetch] Resumed - Market data available
+[09:16:57] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:17:27] [IV Fetch] Resumed - Market data available
+[09:17:33] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:18:03] [IV Fetch] Resumed - Market data available
+[09:18:13] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:18:43] [IV Fetch] Resumed - Market data available
+[09:18:52] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:19:22] [IV Fetch] Resumed - Market data available
+[09:19:28] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 56, 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:19:44] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:21:14] [IV Fetch] Resumed - Market data available
+[09:21:17] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:23:48] [IV Fetch] Resumed - Market data available
+[09:24:06] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:25:37] [IV Fetch] Resumed - Market data available
+[09:25:40] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:26:10] [IV Fetch] Resumed - Market data available
+[09:26:13] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:26:43] [IV Fetch] Resumed - Market data available
+[09:26:49] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:28:20] [IV Fetch] Resumed - Market data available
+[09:28:23] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:30:53] [IV Fetch] Resumed - Market data available
+[09:30:56] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:33:27] [IV Fetch] Resumed - Market data available
+[09:33:30] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:34:00] [IV Fetch] Resumed - Market data available
+[09:34:03] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:34:33] [IV Fetch] Resumed - Market data available
+[09:34:33] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 64, 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:34:36] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:36:07] [IV Fetch] Resumed - Market data available
+[09:36:13] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:37:43] [IV Fetch] Resumed - Market data available
+[09:37:52] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:38:22] [IV Fetch] Resumed - Market data available
+[09:38:32] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:39:02] [IV Fetch] Resumed - Market data available
+[09:39:14] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:39:45] [IV Fetch] Resumed - Market data available
+[09:40:00] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:42:30] [IV Fetch] Resumed - Market data available
+[09:42:33] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:43:04] [IV Fetch] Resumed - Market data available
+[09:43:07] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:47:37] [IV Fetch] Resumed - Market data available
+[09:47:37] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:47:40] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:50:11] [IV Fetch] Resumed - Market data available
+[09:50:14] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:50:44] [IV Fetch] Resumed - Market data available
+[09:51:06] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:51:36] [IV Fetch] Resumed - Market data available
+[09:51:39] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:53:09] [IV Fetch] Resumed - Market data available
+[09:53:12] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:53:42] [IV Fetch] Resumed - Market data available
+[09:53:49] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:58:19] [IV Fetch] Resumed - Market data available
+[09:58:25] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[09:58:56] [IV Fetch] Resumed - Market data available
+[09:58:59] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:02:29] [IV Fetch] Resumed - Market data available
+[10:02:32] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:03:02] [IV Fetch] Resumed - Market data available
+[10:03:05] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:06:36] [IV Fetch] Resumed - Market data available
+[10:06:42] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:06:45] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:07:15] [IV Fetch] Resumed - Market data available
+[10:07:19] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:07:49] [IV Fetch] Resumed - Market data available
+[10:07:52] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:08:22] [IV Fetch] Resumed - Market data available
+[10:08:28] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:13:59] [IV Fetch] Resumed - Market data available
+[10:14:02] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:15:32] [IV Fetch] Resumed - Market data available
+[10:15:39] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:16:09] [IV Fetch] Resumed - Market data available
+[10:16:12] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:16:42] [IV Fetch] Resumed - Market data available
+[10:16:45] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:17:15] [IV Fetch] Resumed - Market data available
+[10:17:28] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:17:58] [IV Fetch] Resumed - Market data available
+[10:18:11] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:18:41] [IV Fetch] Resumed - Market data available
+[10:18:44] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:22:14] [IV Fetch] Resumed - Market data available
+[10:22:17] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:22:47] [IV Fetch] Resumed - Market data available
+[10:22:47] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:22:54] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:24:24] [IV Fetch] Resumed - Market data available
+[10:24:27] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:24:57] [IV Fetch] Resumed - Market data available
+[10:25:00] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:29:31] [IV Fetch] Resumed - Market data available
+[10:29:34] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:32:04] [IV Fetch] Resumed - Market data available
+[10:32:07] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:32:38] [IV Fetch] Resumed - Market data available
+[10:32:50] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:34:20] [IV Fetch] Resumed - Market data available
+[10:34:30] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:37:00] [IV Fetch] Resumed - Market data available
+[10:37:06] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:41:37] [IV Fetch] Resumed - Market data available
+[10:41:53] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:42:23] [IV Fetch] Resumed - Market data available
+[10:42:23] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 78, 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:42:29] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:42:59] [IV Fetch] Resumed - Market data available
+[10:43:05] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:43:35] [IV Fetch] Resumed - Market data available
+[10:43:38] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:45:09] [IV Fetch] Resumed - Market data available
+[10:45:27] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:46:58] [IV Fetch] Resumed - Market data available
+[10:47:04] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:47:34] [IV Fetch] Resumed - Market data available
+[10:47:37] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:49:07] [IV Fetch] Resumed - Market data available
+[10:49:14] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:49:44] [IV Fetch] Resumed - Market data available
+[10:49:53] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:52:24] [IV Fetch] Resumed - Market data available
+[10:52:27] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:52:30] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:53:00] [IV Fetch] Resumed - Market data available
+[10:53:09] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:53:39] [IV Fetch] Resumed - Market data available
+[10:53:46] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:55:16] [IV Fetch] Resumed - Market data available
+[10:55:28] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[10:58:59] [IV Fetch] Resumed - Market data available
+[10:59:02] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:03:33] [IV Fetch] Resumed - Market data available
+[11:03:36] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:04:06] [IV Fetch] Resumed - Market data available
+[11:04:09] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:04:39] [IV Fetch] Resumed - Market data available
+[11:04:42] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:05:12] [IV Fetch] Resumed - Market data available
+[11:05:25] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:05:55] [IV Fetch] Resumed - Market data available
+[11:06:04] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 79, 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:06:07] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:09:38] [IV Fetch] Resumed - Market data available
+[11:09:41] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:10:11] [IV Fetch] Resumed - Market data available
+[11:10:14] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:11:44] [IV Fetch] Resumed - Market data available
+[11:11:51] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:12:21] [IV Fetch] Resumed - Market data available
+[11:12:24] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:12:54] [IV Fetch] Resumed - Market data available
+[11:12:57] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:13:27] [IV Fetch] Resumed - Market data available
+[11:13:30] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:14:00] [IV Fetch] Resumed - Market data available
+[11:14:04] [IV Fetch] No data - Market may be closed. Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 'no_data', 'SENSEX_NEXT': 'no_data'}
+[11:14:31] Server stopped.
+[11:14:35] ============================================================
+[11:14:35]                   MULTI-INDEX DATA SERVER                   
+[11:14:35]             NIFTY + SENSEX | Current + Next Week            
+[11:14:35] ============================================================
+[11:14:52] Loaded 178865 tokens
+[11:14:52] ------------------------------------------------------------
+[11:14:52] NIFTY SETUP
+[11:14:52] ------------------------------------------------------------
+[11:14:52] NIFTY Spot: 26003.25, ATM: 26000
+[11:14:52] NIFTY Expiries: Current=13JAN2026, Next=20JAN2026
+[11:14:52] NIFTY Current: 31 CE + 31 PE
+[11:14:52] NIFTY Next: 31 CE + 31 PE
+[11:14:52] NIFTY Futures: NIFTY27JAN26FUT (49229)
+[11:14:52] ------------------------------------------------------------
+[11:14:52] SENSEX SETUP
+[11:14:52] ------------------------------------------------------------
+[11:14:52] SENSEX Spot: 84604.24, ATM: 84600
+[11:14:52] SENSEX Expiries: Current=08JAN2026, Next=15JAN2026
+[11:14:52] SENSEX Current: 21 CE + 21 PE
+[11:14:52] SENSEX Next: 21 CE + 21 PE
+[11:14:52] SENSEX Futures: SENSEX26JANFUT (1143697)
+[11:14:52] ------------------------------------------------------------
+[11:14:52] BUILDING TOKEN MAPS
+[11:14:52] ------------------------------------------------------------
+[11:14:52] Special tokens: 4, Option tokens: 208
+[11:14:52] Total WebSocket tokens: 212
+[11:14:52]   NFO (NIFTY): 125
+[11:14:52]   BFO (SENSEX): 85
+[11:14:52]   NSE Spot: 1
+[11:14:52]   BSE Spot: 1
+[11:14:52] ------------------------------------------------------------
+[11:14:52] Starting WebSocket...
+[11:14:52] [WS] Connected!
+[11:14:52] [WS] Subscribed 125 NFO tokens (NIFTY)
+[11:14:52] [WS] Subscribed 85 BFO tokens (SENSEX)
+[11:14:52] [WS] Subscribed NIFTY Spot
+[11:14:52] [WS] Subscribed SENSEX Spot
+[11:14:55] Starting IV Fetch thread (Parallel)...
+[11:14:55] [IV Fetch] Thread started - Every 3s
+[11:14:55] ============================================================
+[11:14:55] [IV Fetch] NIFTY: API fetch (13JAN2026/20JAN2026)
+[11:14:55]            SERVER RUNNING: http://127.0.0.1:1212            
+[11:14:55] [IV Fetch] SENSEX: Local calculation (08JAN2026/15JAN2026)
+[11:14:55] ============================================================
+[11:14:55] BACKWARD COMPATIBLE ENDPOINTS (NIFTY Current):
+[11:14:55]   /spot         - NIFTY spot
+[11:14:55]   /futures      - NIFTY futures + depth
+[11:14:55]   /options      - NIFTY current options
+[11:14:55]   /greeks       - NIFTY current Greeks
+[11:14:55]   /tick         - Latest tick (for Order Flow)
+[11:14:55]   /meta         - NIFTY current meta
+[11:14:55] 
+[11:14:55] NEW MULTI-INDEX ENDPOINTS:
+[11:14:55]   /nifty/spot, /nifty/current/options, /nifty/next/options
+[11:14:55]   /sensex/spot, /sensex/current/options, /sensex/next/options
+[11:14:55]   /all_meta     - All indices/expiries meta
+[11:14:55]   /all          - Complete data store
+[11:14:55] ============================================================
+[11:15:54] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:16:57] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:18:00] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:19:02] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 80, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:20:08] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:21:13] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:22:19] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 80, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:23:21] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 80, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:24:23] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 80, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:25:26] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 80, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:26:28] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 80, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:27:31] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 80, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:28:33] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:29:35] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:30:39] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:31:41] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:32:44] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:33:46] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:34:49] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:35:52] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:36:55] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:37:57] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:39:00] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:40:02] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:41:05] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:42:07] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:43:10] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:44:12] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:45:15] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:46:17] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:47:20] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:48:23] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:49:25] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:50:28] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:51:30] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:52:33] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:53:35] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:54:38] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:55:41] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:56:43] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:57:46] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:58:48] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[11:59:51] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:00:53] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:01:56] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:02:58] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:04:01] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:05:03] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:06:06] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:07:08] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:08:11] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:09:13] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:10:16] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:11:19] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:12:22] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:13:24] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:14:27] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:15:29] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:16:32] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:17:34] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:18:36] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:19:39] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:20:41] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:21:44] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:22:46] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:23:48] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:24:51] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:25:53] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:26:56] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:27:58] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:29:01] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:30:03] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:31:06] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:32:08] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:33:10] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:34:13] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:35:15] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:36:17] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:37:20] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:38:22] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:39:24] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:40:27] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:41:29] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:42:32] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:43:34] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:44:36] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:45:39] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:46:41] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:47:44] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:48:46] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:49:49] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:50:51] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:51:54] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:52:56] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:53:59] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:55:01] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:56:04] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:57:06] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:58:09] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[12:59:11] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:00:14] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:01:17] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:02:19] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:03:22] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:04:24] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:05:27] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:06:29] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:07:32] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:08:34] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:09:37] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:10:39] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:11:42] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:12:44] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:13:46] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:14:49] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:15:51] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:16:54] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:17:56] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:18:59] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:20:01] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:21:04] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:22:06] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:23:08] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:24:11] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:25:13] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:26:16] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:27:18] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:28:21] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:29:23] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:30:26] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:31:28] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:32:31] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:33:33] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:34:35] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:35:38] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:36:40] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:37:42] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:38:45] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:39:47] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:40:50] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:41:52] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:42:54] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:43:58] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:45:00] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:46:03] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:47:05] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:48:08] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:49:10] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:50:12] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:51:15] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:52:17] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:53:20] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:54:22] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:55:25] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:56:28] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:57:30] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:58:33] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[13:59:36] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:00:42] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:01:46] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:02:52] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:03:55] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:05:03] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:06:06] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:07:08] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:08:11] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:09:14] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:10:19] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:11:23] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:12:26] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:13:29] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:14:31] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:15:34] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:16:37] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:17:40] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:18:42] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:19:45] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:20:48] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:21:51] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:22:53] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:23:57] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:25:00] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:26:03] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:27:05] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:28:08] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:29:11] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:30:13] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:31:16] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:32:19] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:33:21] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:34:24] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:35:27] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:36:29] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:37:32] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:38:35] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:39:37] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:40:40] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:41:43] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:42:45] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:43:49] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:44:52] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:45:54] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:46:57] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:48:00] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:49:02] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:50:05] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:51:08] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 81, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:52:11] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:53:14] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:54:17] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:55:20] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:56:23] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:57:25] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:58:28] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[14:59:30] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:00:33] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:01:36] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:02:38] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:03:41] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:04:44] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:05:46] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:06:49] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:07:52] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:08:55] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:09:57] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:11:00] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:12:03] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:13:06] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:14:09] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:15:11] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:16:14] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:17:17] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:18:20] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:19:22] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:20:25] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:21:28] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:22:31] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:23:34] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:24:37] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:25:40] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:26:43] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:27:45] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:28:48] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:29:51] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:30:53] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:31:56] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:32:59] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:34:02] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:35:04] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[15:35:39] Server stopped.
+[16:59:45] ============================================================
+[16:59:45]                   MULTI-INDEX DATA SERVER                   
+[16:59:45]             NIFTY + SENSEX | Current + Next Week            
+[16:59:45] ============================================================
+[16:59:45] Loaded 178865 tokens
+[16:59:45] ------------------------------------------------------------
+[16:59:45] NIFTY SETUP
+[16:59:45] ------------------------------------------------------------
+[16:59:45] NIFTY Spot: 25876.85, ATM: 25900
+[16:59:45] NIFTY Expiries: Current=13JAN2026, Next=20JAN2026
+[16:59:45] NIFTY Current: 31 CE + 31 PE
+[16:59:45] NIFTY Next: 31 CE + 31 PE
+[16:59:45] NIFTY Futures: NIFTY27JAN26FUT (49229)
+[16:59:45] ------------------------------------------------------------
+[16:59:45] SENSEX SETUP
+[16:59:45] ------------------------------------------------------------
+[16:59:45] SENSEX Spot: 84180.96, ATM: 84200
+[16:59:45] SENSEX Expiries: Current=15JAN2026, Next=22JAN2026
+[16:59:46] SENSEX Current: 21 CE + 21 PE
+[16:59:46] SENSEX Next: 21 CE + 21 PE
+[16:59:46] SENSEX Futures: SENSEX26JANFUT (1143697)
+[16:59:46] ------------------------------------------------------------
+[16:59:46] BUILDING TOKEN MAPS
+[16:59:46] ------------------------------------------------------------
+[16:59:46] Special tokens: 4, Option tokens: 208
+[16:59:46] Total WebSocket tokens: 212
+[16:59:46]   NFO (NIFTY): 125
+[16:59:46]   BFO (SENSEX): 85
+[16:59:46]   NSE Spot: 1
+[16:59:46]   BSE Spot: 1
+[16:59:46] ------------------------------------------------------------
+[16:59:46] Starting WebSocket...
+[16:59:46] [WS] Connected!
+[16:59:46] [WS] Subscribed 125 NFO tokens (NIFTY)
+[16:59:46] [WS] Subscribed 85 BFO tokens (SENSEX)
+[16:59:46] [WS] Subscribed NIFTY Spot
+[16:59:46] [WS] Subscribed SENSEX Spot
+[16:59:49] Starting IV Fetch thread (Parallel)...
+[16:59:49] [IV Fetch] Thread started - Every 3s
+[16:59:49] ============================================================
+[16:59:49] [IV Fetch] NIFTY: API fetch (13JAN2026/20JAN2026)
+[16:59:49]            SERVER RUNNING: http://127.0.0.1:1212            
+[16:59:49] [IV Fetch] SENSEX: Local calculation (15JAN2026/22JAN2026)
+[16:59:49] ============================================================
+[16:59:49] BACKWARD COMPATIBLE ENDPOINTS (NIFTY Current):
+[16:59:49]   /spot         - NIFTY spot
+[16:59:49]   /futures      - NIFTY futures + depth
+[16:59:49]   /options      - NIFTY current options
+[16:59:49]   /greeks       - NIFTY current Greeks
+[16:59:49]   /tick         - Latest tick (for Order Flow)
+[16:59:49]   /meta         - NIFTY current meta
+[16:59:49] 
+[16:59:49] NEW MULTI-INDEX ENDPOINTS:
+[16:59:49]   /nifty/spot, /nifty/current/options, /nifty/next/options
+[16:59:49]   /sensex/spot, /sensex/current/options, /sensex/next/options
+[16:59:49]   /all_meta     - All indices/expiries meta
+[16:59:49]   /all          - Complete data store
+[16:59:49] ============================================================
+[17:00:49] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:01:46] [WS] Closed
+[17:01:46] [WS] Reconnecting in 5s...
+[17:01:51] [WS] Connected!
+[17:01:51] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:01:51] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:01:51] [WS] Subscribed NIFTY Spot
+[17:01:51] [WS] Subscribed SENSEX Spot
+[17:01:52] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:02:54] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:03:51] [WS] Closed
+[17:03:51] [WS] Reconnecting in 5s...
+[17:03:56] [WS] Connected!
+[17:03:56] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:03:56] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:03:56] [WS] Subscribed NIFTY Spot
+[17:03:56] [WS] Subscribed SENSEX Spot
+[17:03:57] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:05:00] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:05:56] [WS] Closed
+[17:05:56] [WS] Reconnecting in 5s...
+[17:06:01] [WS] Connected!
+[17:06:01] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:06:01] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:06:01] [WS] Subscribed NIFTY Spot
+[17:06:01] [WS] Subscribed SENSEX Spot
+[17:06:02] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:07:05] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:08:01] [WS] Closed
+[17:08:01] [WS] Reconnecting in 5s...
+[17:08:06] [WS] Connected!
+[17:08:06] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:08:06] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:08:06] [WS] Subscribed NIFTY Spot
+[17:08:06] [WS] Subscribed SENSEX Spot
+[17:08:08] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:09:10] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:10:06] [WS] Closed
+[17:10:06] [WS] Reconnecting in 5s...
+[17:10:11] [WS] Connected!
+[17:10:11] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:10:11] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:10:11] [WS] Subscribed NIFTY Spot
+[17:10:11] [WS] Subscribed SENSEX Spot
+[17:10:13] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:11:16] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:12:11] [WS] Closed
+[17:12:11] [WS] Reconnecting in 5s...
+[17:12:16] [WS] Connected!
+[17:12:16] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:12:16] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:12:16] [WS] Subscribed NIFTY Spot
+[17:12:16] [WS] Subscribed SENSEX Spot
+[17:12:18] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:13:21] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:14:16] [WS] Closed
+[17:14:16] [WS] Reconnecting in 5s...
+[17:14:21] [WS] Connected!
+[17:14:21] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:14:21] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:14:21] [WS] Subscribed NIFTY Spot
+[17:14:21] [WS] Subscribed SENSEX Spot
+[17:14:24] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:15:26] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:16:21] [WS] Closed
+[17:16:21] [WS] Reconnecting in 5s...
+[17:16:27] [WS] Connected!
+[17:16:27] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:16:27] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:16:27] [WS] Subscribed NIFTY Spot
+[17:16:27] [WS] Subscribed SENSEX Spot
+[17:16:29] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:17:32] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:18:27] [WS] Closed
+[17:18:27] [WS] Reconnecting in 5s...
+[17:18:32] [WS] Connected!
+[17:18:32] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:18:32] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:18:32] [WS] Subscribed NIFTY Spot
+[17:18:32] [WS] Subscribed SENSEX Spot
+[17:18:34] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:19:37] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:20:32] [WS] Closed
+[17:20:32] [WS] Reconnecting in 5s...
+[17:20:37] [WS] Connected!
+[17:20:37] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:20:37] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:20:37] [WS] Subscribed NIFTY Spot
+[17:20:37] [WS] Subscribed SENSEX Spot
+[17:20:40] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:21:42] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:22:37] [WS] Closed
+[17:22:37] [WS] Reconnecting in 5s...
+[17:22:42] [WS] Connected!
+[17:22:42] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:22:42] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:22:42] [WS] Subscribed NIFTY Spot
+[17:22:42] [WS] Subscribed SENSEX Spot
+[17:22:45] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:23:47] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:24:42] [WS] Closed
+[17:24:42] [WS] Reconnecting in 5s...
+[17:24:47] [WS] Connected!
+[17:24:47] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:24:47] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:24:47] [WS] Subscribed NIFTY Spot
+[17:24:47] [WS] Subscribed SENSEX Spot
+[17:24:50] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:25:52] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:26:47] [WS] Closed
+[17:26:47] [WS] Reconnecting in 5s...
+[17:26:52] [WS] Connected!
+[17:26:52] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:26:52] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:26:52] [WS] Subscribed NIFTY Spot
+[17:26:52] [WS] Subscribed SENSEX Spot
+[17:26:55] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:27:58] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:28:52] [WS] Closed
+[17:28:52] [WS] Reconnecting in 5s...
+[17:28:57] [WS] Connected!
+[17:28:57] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:28:57] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:28:57] [WS] Subscribed NIFTY Spot
+[17:28:57] [WS] Subscribed SENSEX Spot
+[17:29:01] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:30:04] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:30:57] [WS] Closed
+[17:30:57] [WS] Reconnecting in 5s...
+[17:31:03] [WS] Connected!
+[17:31:03] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:31:03] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:31:03] [WS] Subscribed NIFTY Spot
+[17:31:03] [WS] Subscribed SENSEX Spot
+[17:31:06] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:32:11] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:33:03] [WS] Closed
+[17:33:03] [WS] Reconnecting in 5s...
+[17:33:08] [WS] Connected!
+[17:33:08] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:33:08] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:33:08] [WS] Subscribed NIFTY Spot
+[17:33:08] [WS] Subscribed SENSEX Spot
+[17:33:14] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:34:17] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:35:08] [WS] Closed
+[17:35:08] [WS] Reconnecting in 5s...
+[17:35:13] [WS] Connected!
+[17:35:13] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:35:13] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:35:13] [WS] Subscribed NIFTY Spot
+[17:35:13] [WS] Subscribed SENSEX Spot
+[17:35:19] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:36:22] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:37:13] [WS] Closed
+[17:37:13] [WS] Reconnecting in 5s...
+[17:37:18] [WS] Connected!
+[17:37:18] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:37:18] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:37:18] [WS] Subscribed NIFTY Spot
+[17:37:18] [WS] Subscribed SENSEX Spot
+[17:37:25] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:38:28] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:39:18] [WS] Closed
+[17:39:18] [WS] Reconnecting in 5s...
+[17:39:23] [WS] Connected!
+[17:39:23] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:39:23] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:39:23] [WS] Subscribed NIFTY Spot
+[17:39:23] [WS] Subscribed SENSEX Spot
+[17:39:31] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:40:34] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:41:23] [WS] Closed
+[17:41:23] [WS] Reconnecting in 5s...
+[17:41:28] [WS] Connected!
+[17:41:28] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:41:28] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:41:28] [WS] Subscribed NIFTY Spot
+[17:41:28] [WS] Subscribed SENSEX Spot
+[17:41:38] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:42:42] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:43:28] [WS] Closed
+[17:43:28] [WS] Reconnecting in 5s...
+[17:43:34] [WS] Connected!
+[17:43:34] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:43:34] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:43:34] [WS] Subscribed NIFTY Spot
+[17:43:34] [WS] Subscribed SENSEX Spot
+[17:43:49] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:44:52] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:45:34] [WS] Closed
+[17:45:34] [WS] Reconnecting in 5s...
+[17:45:39] [WS] Connected!
+[17:45:39] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:45:39] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:45:39] [WS] Subscribed NIFTY Spot
+[17:45:39] [WS] Subscribed SENSEX Spot
+[17:45:55] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:46:58] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:47:39] [WS] Closed
+[17:47:39] [WS] Reconnecting in 5s...
+[17:47:44] [WS] Connected!
+[17:47:44] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:47:44] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:47:44] [WS] Subscribed NIFTY Spot
+[17:47:44] [WS] Subscribed SENSEX Spot
+[17:48:01] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:49:04] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:49:44] [WS] Closed
+[17:49:44] [WS] Reconnecting in 5s...
+[17:49:49] [WS] Connected!
+[17:49:49] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:49:49] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:49:49] [WS] Subscribed NIFTY Spot
+[17:49:49] [WS] Subscribed SENSEX Spot
+[17:50:07] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:51:09] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:51:49] [WS] Closed
+[17:51:49] [WS] Reconnecting in 5s...
+[17:51:54] [WS] Connected!
+[17:51:54] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:51:54] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:51:54] [WS] Subscribed NIFTY Spot
+[17:51:54] [WS] Subscribed SENSEX Spot
+[17:52:12] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:53:15] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:53:54] [WS] Closed
+[17:53:54] [WS] Reconnecting in 5s...
+[17:53:59] [WS] Connected!
+[17:53:59] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:53:59] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:53:59] [WS] Subscribed NIFTY Spot
+[17:53:59] [WS] Subscribed SENSEX Spot
+[17:54:20] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:55:23] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:55:59] [WS] Closed
+[17:55:59] [WS] Reconnecting in 5s...
+[17:56:04] [WS] Connected!
+[17:56:04] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:56:04] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:56:04] [WS] Subscribed NIFTY Spot
+[17:56:04] [WS] Subscribed SENSEX Spot
+[17:56:25] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:57:28] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:58:04] [WS] Closed
+[17:58:04] [WS] Reconnecting in 5s...
+[17:58:09] [WS] Connected!
+[17:58:09] [WS] Subscribed 125 NFO tokens (NIFTY)
+[17:58:09] [WS] Subscribed 85 BFO tokens (SENSEX)
+[17:58:09] [WS] Subscribed NIFTY Spot
+[17:58:09] [WS] Subscribed SENSEX Spot
+[17:58:33] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[17:59:35] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[18:00:09] [WS] Closed
+[18:00:09] [WS] Reconnecting in 5s...
+[18:00:15] [WS] Connected!
+[18:00:15] [WS] Subscribed 125 NFO tokens (NIFTY)
+[18:00:15] [WS] Subscribed 85 BFO tokens (SENSEX)
+[18:00:15] [WS] Subscribed NIFTY Spot
+[18:00:15] [WS] Subscribed SENSEX Spot
+[18:00:38] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[18:01:41] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[18:02:15] [WS] Closed
+[18:02:15] [WS] Reconnecting in 5s...
+[18:02:20] [WS] Connected!
+[18:02:20] [WS] Subscribed 125 NFO tokens (NIFTY)
+[18:02:20] [WS] Subscribed 85 BFO tokens (SENSEX)
+[18:02:20] [WS] Subscribed NIFTY Spot
+[18:02:20] [WS] Subscribed SENSEX Spot
+[18:02:43] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[18:03:46] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[19:30:13] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[19:31:16] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[19:32:19] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[19:32:25] Server stopped.
+[22:29:00] ============================================================
+[22:29:00]                   MULTI-INDEX DATA SERVER                   
+[22:29:00]             NIFTY + SENSEX | Current + Next Week            
+[22:29:00] ============================================================
+[22:29:01] Loaded 178865 tokens
+[22:29:01] ------------------------------------------------------------
+[22:29:01] NIFTY SETUP
+[22:29:01] ------------------------------------------------------------
+[22:29:01] NIFTY Spot: 25876.85, ATM: 25900
+[22:29:01] NIFTY Expiries: Current=13JAN2026, Next=20JAN2026
+[22:29:01] NIFTY Current: 31 CE + 31 PE
+[22:29:01] NIFTY Next: 31 CE + 31 PE
+[22:29:01] NIFTY Futures: NIFTY27JAN26FUT (49229)
+[22:29:01] ------------------------------------------------------------
+[22:29:01] SENSEX SETUP
+[22:29:01] ------------------------------------------------------------
+[22:29:01] SENSEX Spot: 84180.96, ATM: 84200
+[22:29:01] SENSEX Expiries: Current=15JAN2026, Next=22JAN2026
+[22:29:01] SENSEX Current: 21 CE + 21 PE
+[22:29:01] SENSEX Next: 21 CE + 21 PE
+[22:29:01] SENSEX Futures: SENSEX26JANFUT (1143697)
+[22:29:01] ------------------------------------------------------------
+[22:29:01] BUILDING TOKEN MAPS
+[22:29:01] ------------------------------------------------------------
+[22:29:01] Special tokens: 4, Option tokens: 208
+[22:29:01] Total WebSocket tokens: 212
+[22:29:01]   NFO (NIFTY): 125
+[22:29:01]   BFO (SENSEX): 85
+[22:29:01]   NSE Spot: 1
+[22:29:01]   BSE Spot: 1
+[22:29:01] ------------------------------------------------------------
+[22:29:01] Starting WebSocket...
+[22:29:01] [WS] Connected!
+[22:29:01] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:29:01] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:29:01] [WS] Subscribed NIFTY Spot
+[22:29:01] [WS] Subscribed SENSEX Spot
+[22:29:04] Starting IV Fetch thread (Parallel)...
+[22:29:04] [IV Fetch] Thread started - Every 3s
+[22:29:04] ============================================================
+[22:29:04] [IV Fetch] NIFTY: API fetch (13JAN2026/20JAN2026)
+[22:29:04]            SERVER RUNNING: http://127.0.0.1:1212            
+[22:29:04] [IV Fetch] SENSEX: Local calculation (15JAN2026/22JAN2026)
+[22:29:04] ============================================================
+[22:29:04] BACKWARD COMPATIBLE ENDPOINTS (NIFTY Current):
+[22:29:04]   /spot         - NIFTY spot
+[22:29:04]   /futures      - NIFTY futures + depth
+[22:29:04]   /options      - NIFTY current options
+[22:29:04]   /greeks       - NIFTY current Greeks
+[22:29:04]   /tick         - Latest tick (for Order Flow)
+[22:29:04]   /meta         - NIFTY current meta
+[22:29:04] 
+[22:29:04] NEW MULTI-INDEX ENDPOINTS:
+[22:29:04]   /nifty/spot, /nifty/current/options, /nifty/next/options
+[22:29:04]   /sensex/spot, /sensex/current/options, /sensex/next/options
+[22:29:04]   /all_meta     - All indices/expiries meta
+[22:29:04]   /all          - Complete data store
+[22:29:04] ============================================================
+[22:30:04] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:31:01] [WS] Closed
+[22:31:01] [WS] Reconnecting in 5s...
+[22:31:06] [WS] Connected!
+[22:31:06] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:31:06] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:31:06] [WS] Subscribed NIFTY Spot
+[22:31:06] [WS] Subscribed SENSEX Spot
+[22:31:06] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:32:09] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:33:06] [WS] Closed
+[22:33:06] [WS] Reconnecting in 5s...
+[22:33:11] [WS] Connected!
+[22:33:11] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:33:11] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:33:11] [WS] Subscribed NIFTY Spot
+[22:33:11] [WS] Subscribed SENSEX Spot
+[22:33:11] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:34:14] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:35:11] [WS] Closed
+[22:35:11] [WS] Reconnecting in 5s...
+[22:35:16] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:35:17] [WS] Connected!
+[22:35:17] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:35:17] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:35:17] [WS] Subscribed NIFTY Spot
+[22:35:17] [WS] Subscribed SENSEX Spot
+[22:36:19] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:37:17] [WS] Closed
+[22:37:17] [WS] Reconnecting in 5s...
+[22:37:22] [WS] Connected!
+[22:37:22] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:37:22] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:37:22] [WS] Subscribed NIFTY Spot
+[22:37:22] [WS] Subscribed SENSEX Spot
+[22:37:22] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:38:24] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:39:22] [WS] Closed
+[22:39:22] [WS] Reconnecting in 5s...
+[22:39:27] [WS] Connected!
+[22:39:27] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:39:27] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:39:27] [WS] Subscribed NIFTY Spot
+[22:39:27] [WS] Subscribed SENSEX Spot
+[22:39:27] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:40:30] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:41:27] [WS] Closed
+[22:41:27] [WS] Reconnecting in 5s...
+[22:41:32] [WS] Connected!
+[22:41:32] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:41:32] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:41:32] [WS] Subscribed NIFTY Spot
+[22:41:32] [WS] Subscribed SENSEX Spot
+[22:41:32] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:42:35] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:43:32] [WS] Closed
+[22:43:32] [WS] Reconnecting in 5s...
+[22:43:37] [WS] Connected!
+[22:43:37] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:43:37] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:43:37] [WS] Subscribed NIFTY Spot
+[22:43:37] [WS] Subscribed SENSEX Spot
+[22:43:38] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:44:41] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:45:37] [WS] Closed
+[22:45:37] [WS] Reconnecting in 5s...
+[22:45:42] [WS] Connected!
+[22:45:42] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:45:42] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:45:42] [WS] Subscribed NIFTY Spot
+[22:45:42] [WS] Subscribed SENSEX Spot
+[22:45:43] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:46:51] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:47:42] [WS] Closed
+[22:47:42] [WS] Reconnecting in 5s...
+[22:47:47] [WS] Connected!
+[22:47:47] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:47:47] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:47:47] [WS] Subscribed NIFTY Spot
+[22:47:47] [WS] Subscribed SENSEX Spot
+[22:48:05] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:49:14] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:49:47] [WS] Closed
+[22:49:47] [WS] Reconnecting in 5s...
+[22:49:52] [WS] Connected!
+[22:49:52] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:49:52] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:49:52] [WS] Subscribed NIFTY Spot
+[22:49:52] [WS] Subscribed SENSEX Spot
+[22:50:24] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:51:32] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:51:53] [WS] Closed
+[22:51:53] [WS] Reconnecting in 5s...
+[22:51:58] [WS] Connected!
+[22:51:58] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:51:58] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:51:58] [WS] Subscribed NIFTY Spot
+[22:51:58] [WS] Subscribed SENSEX Spot
+[22:52:34] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:53:37] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:53:58] [WS] Closed
+[22:53:58] [WS] Reconnecting in 5s...
+[22:54:03] [WS] Connected!
+[22:54:03] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:54:03] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:54:03] [WS] Subscribed NIFTY Spot
+[22:54:03] [WS] Subscribed SENSEX Spot
+[22:54:40] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:55:46] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:56:03] [WS] Closed
+[22:56:03] [WS] Reconnecting in 5s...
+[22:56:08] [WS] Connected!
+[22:56:08] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:56:08] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:56:08] [WS] Subscribed NIFTY Spot
+[22:56:08] [WS] Subscribed SENSEX Spot
+[22:56:56] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:57:58] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[22:58:08] [WS] Closed
+[22:58:08] [WS] Reconnecting in 5s...
+[22:58:13] [WS] Connected!
+[22:58:13] [WS] Subscribed 125 NFO tokens (NIFTY)
+[22:58:13] [WS] Subscribed 85 BFO tokens (SENSEX)
+[22:58:13] [WS] Subscribed NIFTY Spot
+[22:58:13] [WS] Subscribed SENSEX Spot
+[22:59:01] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[23:00:04] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[23:00:13] [WS] Closed
+[23:00:13] [WS] Reconnecting in 5s...
+[23:00:18] [WS] Connected!
+[23:00:18] [WS] Subscribed 125 NFO tokens (NIFTY)
+[23:00:18] [WS] Subscribed 85 BFO tokens (SENSEX)
+[23:00:18] [WS] Subscribed NIFTY Spot
+[23:00:18] [WS] Subscribed SENSEX Spot
+[23:01:06] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[23:02:09] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[23:02:18] [WS] Closed
+[23:02:18] [WS] Reconnecting in 5s...
+[23:02:23] [WS] Connected!
+[23:02:23] [WS] Subscribed 125 NFO tokens (NIFTY)
+[23:02:23] [WS] Subscribed 85 BFO tokens (SENSEX)
+[23:02:23] [WS] Subscribed NIFTY Spot
+[23:02:23] [WS] Subscribed SENSEX Spot
+[23:03:15] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[23:04:23] [WS] Closed
+[23:04:23] [WS] Reconnecting in 5s...
+[23:04:24] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[23:04:28] [WS] Connected!
+[23:04:28] [WS] Subscribed 125 NFO tokens (NIFTY)
+[23:04:28] [WS] Subscribed 85 BFO tokens (SENSEX)
+[23:04:28] [WS] Subscribed NIFTY Spot
+[23:04:28] [WS] Subscribed SENSEX Spot
+[23:05:27] [IV Fetch] Results: {'NIFTY_CURRENT': 'no_data', 'NIFTY_NEXT': 82, 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[23:06:28] [WS] Closed
+[23:06:28] [WS] Reconnecting in 5s...
+[23:06:29] [IV Fetch] Results: {'NIFTY_CURRENT': 83, 'NIFTY_NEXT': 'no_data', 'SENSEX_CURRENT': 21, 'SENSEX_NEXT': 21}
+[23:06:33] [WS] Connected!
+[23:06:33] [WS] Subscribed 125 NFO tokens (NIFTY)
+[23:06:33] [WS] Subscribed 85 BFO tokens (SENSEX)
+[23:06:33] [WS] Subscribed NIFTY Spot
+[23:06:33] [WS] Subscribed SENSEX Spot
+[23:07:31] Server stopped.

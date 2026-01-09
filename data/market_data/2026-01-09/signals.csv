@@ -1,0 +1,113 @@
+time,signal_type,signal_name,reason,position_active,action_taken
+09:29,ENTRY,CREDIT_SPREAD_CALL,EXEC_FAILED: Leg1 failed: Simulated order failure,False,SKIPPED
+09:31,EXIT,TRAIL_TIGHTER,MOMENTUM_WEAKENING,True,LOGGED
+09:33,EXIT,FULL_EXIT,WALL_BREAK_RISK,False,EXECUTED
+09:35,ENTRY,CREDIT_SPREAD_CALL,EXEC_FAILED: Leg2 failed: Simulated order failure (Leg1 filled!),False,SKIPPED
+09:37,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+09:38,EXIT,FULL_EXIT,WALL_BREAK_RISK,False,EXECUTED
+09:40,EXIT,FULL_EXIT,WALL_BREAK_RISK,False,EXECUTED
+09:41,EXIT,FULL_EXIT,WALL_BREAK_RISK,False,EXECUTED
+09:45,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+09:46,EXIT,FULL_EXIT,OF_AGGRESSIVE_OPPOSITE,False,EXECUTED
+09:49,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+09:50,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+09:53,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:05,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:09,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:11,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:12,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:16,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:20,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:29,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:32,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:36,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:40,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:41,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:48,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:49,EXIT,CONSIDER_EXIT,WEAK_SCORE,True,LOGGED
+10:54,EXIT,TRAIL_TIGHTER,MOMENTUM_WEAKENING,True,LOGGED
+10:55,EXIT,FULL_EXIT,WALL_BREAK_RISK,False,EXECUTED
+10:56,ENTRY,CREDIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+10:57,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+10:58,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+10:59,ENTRY,CREDIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+11:00,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:19,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:24,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:25,ENTRY,CREDIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+11:36,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:39,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:44,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:47,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:48,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:49,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:50,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:51,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:52,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:53,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+11:56,ENTRY,DEBIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+11:57,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:01,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:02,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:10,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:14,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:18,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:21,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:22,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:25,ENTRY,CREDIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+12:26,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:27,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:28,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:38,ENTRY,CREDIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+12:41,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:42,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:45,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:48,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:49,ENTRY,DEBIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+12:50,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+12:57,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+13:17,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+13:24,ENTRY,DEBIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+13:25,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+13:31,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+13:45,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+13:46,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+13:47,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+13:48,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+13:52,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+13:55,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+13:56,ENTRY,CREDIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+14:02,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:03,ENTRY,DEBIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+14:06,ENTRY,CREDIT_SPREAD_CALL,Opposite INITIATIVE - no CREDIT entry,False,SKIPPED
+14:07,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:10,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:11,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:12,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:13,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:14,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:22,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:23,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:27,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:28,ENTRY,CREDIT_SPREAD_CALL,Opposite INITIATIVE - no CREDIT entry,False,SKIPPED
+14:29,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:36,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:37,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:38,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:39,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:40,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:51,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+14:59,ENTRY,DEBIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+15:00,ENTRY,DEBIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+15:04,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+15:05,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+15:09,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+15:10,ENTRY,CREDIT_SPREAD_CALL,Max trades (6) reached for today,False,SKIPPED
+15:11,ENTRY,CREDIT_SPREAD_PUT,Max trades (6) reached for today,False,SKIPPED
+15:16,ENTRY,DEBIT_SPREAD_PUT,Too late - no new trades after 15:15,False,SKIPPED
+15:17,ENTRY,CREDIT_SPREAD_CALL,Too late - no new trades after 15:15,False,SKIPPED
+15:18,ENTRY,CREDIT_SPREAD_CALL,Too late - no new trades after 15:15,False,SKIPPED
+15:19,ENTRY,CREDIT_SPREAD_CALL,Too late - no new trades after 15:15,False,SKIPPED
+15:20,ENTRY,CREDIT_SPREAD_PUT,Too late - no new trades after 15:15,False,SKIPPED
+15:21,ENTRY,CREDIT_SPREAD_CALL,Too late - no new trades after 15:15,False,SKIPPED
+15:22,ENTRY,CREDIT_SPREAD_CALL,Too late - no new trades after 15:15,False,SKIPPED

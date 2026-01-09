@@ -1,0 +1,352 @@
+[23:47:19] ============================================================
+[23:47:19]                      NIFTY DATA SERVER                      
+[23:47:19] ============================================================
+[23:47:20] Spot: 26146.55
+[23:47:20] ATM: 26150
+[23:47:20] Expiry: 06JAN2026
+[23:47:20] Futures: NIFTY27JAN26FUT (49229)
+[23:47:20] Options: 31 CE + 31 PE
+[23:47:20] Total tokens: 64
+[23:47:20] Starting WebSocket...
+[23:47:20] [WS] Connected!
+[23:47:20] [WS] Subscribed 63 NFO tokens
+[23:47:20] [WS] Subscribed NIFTY Spot
+[23:47:23] Starting IV Fetch thread (Greeks calculated on tick)...
+[23:47:23] [IV Fetch] Thread started (interval: 1.5s) - Greeks calculated on each tick
+[23:47:23] ============================================================
+[23:47:23]            SERVER RUNNING: http://127.0.0.1:1212            
+[23:47:23] ============================================================
+[23:47:23] Endpoints:
+[23:47:23]   /health       - Health check
+[23:47:23]   /spot         - NIFTY spot
+[23:47:23]   /futures      - NIFTY futures + depth
+[23:47:23]   /options      - All options by strike
+[23:47:23]   /options/24000- Specific strike
+[23:47:23]   /greeks       - Greeks (real-time, calculated on tick)
+[23:47:23]   /greeks/24000 - Greeks for strike
+[23:47:23]   /tick         - Latest tick
+[23:47:23]   /all          - All data
+[23:47:23]   /status       - Server status
+[23:47:23]   /meta         - Expiry, ATM, strikes
+[23:47:23] ============================================================
+[23:47:54] [IV Fetch] Updated IV for 80 strikes
+[23:48:27] [IV Fetch] Updated IV for 80 strikes
+[23:49:00] [IV Fetch] Updated IV for 80 strikes
+[23:49:20] [WS] Closed
+[23:49:20] [WS] Reconnecting in 5s...
+[23:49:25] [WS] Connected!
+[23:49:25] [WS] Subscribed 63 NFO tokens
+[23:49:25] [WS] Subscribed NIFTY Spot
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:25] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:49:33] [IV Fetch] Updated IV for 80 strikes
+[23:50:06] [IV Fetch] Updated IV for 80 strikes
+[23:50:38] [IV Fetch] Updated IV for 80 strikes
+[23:51:11] [IV Fetch] Updated IV for 80 strikes
+[23:51:25] [WS] Closed
+[23:51:25] [WS] Reconnecting in 5s...
+[23:51:30] [WS] Connected!
+[23:51:30] [WS] Subscribed 63 NFO tokens
+[23:51:30] [WS] Subscribed NIFTY Spot
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:30] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:51:44] [IV Fetch] Updated IV for 80 strikes
+[23:52:17] [IV Fetch] Updated IV for 80 strikes
+[23:52:50] [IV Fetch] Updated IV for 80 strikes
+[23:53:23] [IV Fetch] Updated IV for 80 strikes
+[23:53:30] [WS] Closed
+[23:53:30] [WS] Reconnecting in 5s...
+[23:53:36] [WS] Connected!
+[23:53:36] [WS] Subscribed 63 NFO tokens
+[23:53:36] [WS] Subscribed NIFTY Spot
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:36] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:53:55] [IV Fetch] Updated IV for 80 strikes
+[23:54:28] [IV Fetch] Updated IV for 80 strikes
+[23:55:01] [IV Fetch] Updated IV for 80 strikes
+[23:55:34] [IV Fetch] Updated IV for 80 strikes
+[23:55:36] [WS] Closed
+[23:55:36] [WS] Reconnecting in 5s...
+[23:55:41] [WS] Connected!
+[23:55:41] [WS] Subscribed 63 NFO tokens
+[23:55:41] [WS] Subscribed NIFTY Spot
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:41] [WS] Error: calculate_delta() missing 1 required positional argument: 'option_type'
+[23:55:45] Server stopped.
+[23:55:55] ============================================================
+[23:55:55]                      NIFTY DATA SERVER                      
+[23:55:55] ============================================================
+[23:55:55] Spot: 26146.55
+[23:55:55] ATM: 26150
+[23:55:55] Expiry: 06JAN2026
+[23:55:55] Futures: NIFTY27JAN26FUT (49229)
+[23:55:55] Options: 31 CE + 31 PE
+[23:55:55] Total tokens: 64
+[23:55:55] Starting WebSocket...
+[23:55:55] [WS] Connected!
+[23:55:55] [WS] Subscribed 63 NFO tokens
+[23:55:55] [WS] Subscribed NIFTY Spot
+[23:55:58] Starting IV Fetch thread (Greeks calculated on tick)...
+[23:55:58] [IV Fetch] Thread started (interval: 1.5s) - Greeks calculated on each tick
+[23:55:58] ============================================================
+[23:55:58]            SERVER RUNNING: http://127.0.0.1:1212            
+[23:55:58] ============================================================
+[23:55:58] Endpoints:
+[23:55:58]   /health       - Health check
+[23:55:58]   /spot         - NIFTY spot
+[23:55:58]   /futures      - NIFTY futures + depth
+[23:55:58]   /options      - All options by strike
+[23:55:58]   /options/24000- Specific strike
+[23:55:58]   /greeks       - Greeks (real-time, calculated on tick)
+[23:55:58]   /greeks/24000 - Greeks for strike
+[23:55:58]   /tick         - Latest tick
+[23:55:58]   /all          - All data
+[23:55:58]   /status       - Server status
+[23:55:58]   /meta         - Expiry, ATM, strikes
+[23:55:58] ============================================================
+[23:56:30] [IV Fetch] Updated IV for 80 strikes
+[23:56:55] Server stopped.

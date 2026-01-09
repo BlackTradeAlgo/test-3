@@ -1,0 +1,97 @@
+time,action,strategy,leg,strike,option_type,qty,entry_price,exit_price,exit_time,pnl,confidence,base_score,regime,skip_reason
+09:29,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,EXEC_FAILED: Leg1 failed: Simulated order failure
+09:30,ENTRY,CREDIT_SPREAD_PUT,,,,,,,,,LOW,30,DIRECTIONAL_RANGE,
+09:33,EXIT,CREDIT_SPREAD_PUT,,,,,,,09:33,,,,,
+09:35,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,EXEC_FAILED: Leg2 failed: Simulated order failure (Leg1 filled!)
+09:36,ENTRY,CREDIT_SPREAD_PUT,,,,,,,,,LOW,20,DIRECTIONAL_RANGE,
+09:38,EXIT,CREDIT_SPREAD_PUT,,,,,,,09:38,,,,,
+09:40,ENTRY,CREDIT_SPREAD_CALL,,,,,,,,,LOW,-40,DIRECTIONAL_RANGE,
+09:41,ENTRY,CREDIT_SPREAD_PUT,,,,,,,,,LOW,20,DIRECTIONAL_RANGE,
+09:44,ENTRY,CREDIT_SPREAD_PUT,,,,,,,,,LOW,30,DIRECTIONAL_RANGE,
+09:46,EXIT,CREDIT_SPREAD_PUT,,,,,,,09:46,,,,,
+09:47,ENTRY,CREDIT_SPREAD_PUT,,,,,,,,,LOW,30,DIRECTIONAL_RANGE,
+10:55,EXIT,CREDIT_SPREAD_PUT,,,,,,,10:55,,,,,
+10:56,SKIP,CREDIT_SPREAD_PUT,,,,,,,,,,20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+10:57,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+10:58,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+10:59,SKIP,CREDIT_SPREAD_PUT,,,,,,,,,,20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:00,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:19,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:24,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:25,SKIP,CREDIT_SPREAD_PUT,,,,,,,,,,40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:36,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:39,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:44,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:47,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:48,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:49,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-60,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:50,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:51,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:52,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-60,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:53,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:56,SKIP,DEBIT_SPREAD_PUT,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+11:57,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:01,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:02,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:10,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:14,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:18,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:21,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:22,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:25,SKIP,CREDIT_SPREAD_PUT,,,,,,,,,,30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:26,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:27,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:28,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:38,SKIP,CREDIT_SPREAD_PUT,,,,,,,,,,20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:41,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-70,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:42,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:45,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:48,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:49,SKIP,DEBIT_SPREAD_PUT,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:50,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+12:57,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:17,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-70,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:24,SKIP,DEBIT_SPREAD_PUT,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:25,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:31,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:45,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:46,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:47,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:48,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:52,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:55,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+13:56,SKIP,CREDIT_SPREAD_PUT,,,,,,,,,,20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:02,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:03,SKIP,DEBIT_SPREAD_PUT,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:06,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Opposite INITIATIVE - no CREDIT entry
+14:07,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:10,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:11,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:12,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:13,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:14,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:22,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:23,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:27,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:28,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Opposite INITIATIVE - no CREDIT entry
+14:29,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:36,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:37,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:38,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:39,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:40,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:51,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+14:59,SKIP,DEBIT_SPREAD_PUT,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+15:00,SKIP,DEBIT_SPREAD_PUT,,,,,,,,,,-40,DIRECTIONAL_RANGE,Max trades (6) reached for today
+15:04,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+15:05,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-30,DIRECTIONAL_RANGE,Max trades (6) reached for today
+15:09,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+15:10,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+15:11,SKIP,CREDIT_SPREAD_PUT,,,,,,,,,,20,DIRECTIONAL_RANGE,Max trades (6) reached for today
+15:16,SKIP,DEBIT_SPREAD_PUT,,,,,,,,,,-40,DIRECTIONAL_RANGE,Too late - no new trades after 15:15
+15:17,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Too late - no new trades after 15:15
+15:18,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Too late - no new trades after 15:15
+15:19,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Too late - no new trades after 15:15
+15:20,SKIP,CREDIT_SPREAD_PUT,,,,,,,,,,20,DIRECTIONAL_RANGE,Too late - no new trades after 15:15
+15:21,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-40,DIRECTIONAL_RANGE,Too late - no new trades after 15:15
+15:22,SKIP,CREDIT_SPREAD_CALL,,,,,,,,,,-20,DIRECTIONAL_RANGE,Too late - no new trades after 15:15

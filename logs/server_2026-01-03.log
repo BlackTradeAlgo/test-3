@@ -1,0 +1,204 @@
+[18:47:12] ============================================================
+[18:47:12]                      NIFTY DATA SERVER                      
+[18:47:12] ============================================================
+[18:47:12] Spot: 26328.55
+[18:47:12] ATM: 26350
+[18:47:20] Expiry: 06JAN2026
+[18:47:20] Futures: NIFTY27JAN26FUT (49229)
+[18:47:20] Options: 31 CE + 31 PE
+[18:47:20] Total tokens: 64
+[18:47:20] Starting WebSocket...
+[18:47:20] [WS] Connected!
+[18:47:20] [WS] Subscribed 63 NFO tokens
+[18:47:20] [WS] Subscribed NIFTY Spot
+[18:47:23] Starting IV Fetch thread (Greeks calculated on tick)...
+[18:47:23] [IV Fetch] Thread started (interval: 1.5s) - Greeks calculated on each tick
+[18:47:23] ============================================================
+[18:47:23]            SERVER RUNNING: http://127.0.0.1:1212            
+[18:47:23] ============================================================
+[18:47:23] Endpoints:
+[18:47:23]   /health       - Health check
+[18:47:23]   /spot         - NIFTY spot
+[18:47:23]   /futures      - NIFTY futures + depth
+[18:47:23]   /options      - All options by strike
+[18:47:23]   /options/24000- Specific strike
+[18:47:23]   /greeks       - Greeks (real-time, calculated on tick)
+[18:47:23]   /greeks/24000 - Greeks for strike
+[18:47:23]   /tick         - Latest tick
+[18:47:23]   /all          - All data
+[18:47:23]   /status       - Server status
+[18:47:23]   /meta         - Expiry, ATM, strikes
+[18:47:23] ============================================================
+[18:47:23] [IV Fetch] No data - Market may be closed
+[18:49:20] [WS] Closed
+[18:49:20] [WS] Reconnecting in 5s...
+[18:49:25] [WS] Connected!
+[18:49:25] [WS] Subscribed 63 NFO tokens
+[18:49:25] [WS] Subscribed NIFTY Spot
+[18:51:25] [WS] Closed
+[18:51:25] [WS] Reconnecting in 5s...
+[18:51:30] [WS] Connected!
+[18:51:30] [WS] Subscribed 63 NFO tokens
+[18:51:30] [WS] Subscribed NIFTY Spot
+[18:53:30] [WS] Closed
+[18:53:30] [WS] Reconnecting in 5s...
+[18:53:36] [WS] Connected!
+[18:53:36] [WS] Subscribed 63 NFO tokens
+[18:53:36] [WS] Subscribed NIFTY Spot
+[18:55:36] [WS] Closed
+[18:55:36] [WS] Reconnecting in 5s...
+[18:55:41] [WS] Connected!
+[18:55:41] [WS] Subscribed 63 NFO tokens
+[18:55:41] [WS] Subscribed NIFTY Spot
+[18:57:41] [WS] Closed
+[18:57:41] [WS] Reconnecting in 5s...
+[18:57:46] [WS] Connected!
+[18:57:46] [WS] Subscribed 63 NFO tokens
+[18:57:46] [WS] Subscribed NIFTY Spot
+[18:59:46] [WS] Closed
+[18:59:46] [WS] Reconnecting in 5s...
+[18:59:51] [WS] Connected!
+[18:59:51] [WS] Subscribed 63 NFO tokens
+[18:59:51] [WS] Subscribed NIFTY Spot
+[19:01:51] [WS] Closed
+[19:01:51] [WS] Reconnecting in 5s...
+[19:01:56] [WS] Connected!
+[19:01:56] [WS] Subscribed 63 NFO tokens
+[19:01:56] [WS] Subscribed NIFTY Spot
+[19:03:57] [WS] Closed
+[19:03:57] [WS] Reconnecting in 5s...
+[19:04:02] [WS] Connected!
+[19:04:02] [WS] Subscribed 63 NFO tokens
+[19:04:02] [WS] Subscribed NIFTY Spot
+[19:06:02] [WS] Closed
+[19:06:02] [WS] Reconnecting in 5s...
+[19:06:07] [WS] Connected!
+[19:06:07] [WS] Subscribed 63 NFO tokens
+[19:06:07] [WS] Subscribed NIFTY Spot
+[19:08:08] [WS] Closed
+[19:08:08] [WS] Reconnecting in 5s...
+[19:08:13] [WS] Connected!
+[19:08:13] [WS] Subscribed 63 NFO tokens
+[19:08:13] [WS] Subscribed NIFTY Spot
+[19:10:13] [WS] Closed
+[19:10:13] [WS] Reconnecting in 5s...
+[19:10:18] [WS] Connected!
+[19:10:18] [WS] Subscribed 63 NFO tokens
+[19:10:18] [WS] Subscribed NIFTY Spot
+[23:53:46] [WS] Error: Connection timed out
+[23:53:46] [WS] Closed
+[23:53:46] [WS] Reconnecting in 5s...
+[23:53:51] [WS] Connected!
+[23:53:51] [WS] Subscribed 63 NFO tokens
+[23:53:51] [WS] Subscribed NIFTY Spot
+[23:55:51] [WS] Closed
+[23:55:51] [WS] Reconnecting in 5s...
+[23:55:56] [WS] Connected!
+[23:55:56] [WS] Subscribed 63 NFO tokens
+[23:55:56] [WS] Subscribed NIFTY Spot
+[23:57:56] [WS] Closed
+[23:57:56] [WS] Reconnecting in 5s...
+[23:58:02] [WS] Connected!
+[23:58:02] [WS] Subscribed 63 NFO tokens
+[23:58:02] [WS] Subscribed NIFTY Spot
+[00:00:02] [WS] Closed
+[00:00:02] [WS] Reconnecting in 5s...
+[00:00:07] [WS] Connected!
+[00:00:07] [WS] Subscribed 63 NFO tokens
+[00:00:07] [WS] Subscribed NIFTY Spot
+[00:02:07] [WS] Closed
+[00:02:07] [WS] Reconnecting in 5s...
+[00:02:12] [WS] Connected!
+[00:02:12] [WS] Subscribed 63 NFO tokens
+[00:02:12] [WS] Subscribed NIFTY Spot
+[00:04:12] [WS] Closed
+[00:04:12] [WS] Reconnecting in 5s...
+[00:04:17] [WS] Connected!
+[00:04:17] [WS] Subscribed 63 NFO tokens
+[00:04:17] [WS] Subscribed NIFTY Spot
+[00:06:17] [WS] Closed
+[00:06:17] [WS] Reconnecting in 5s...
+[00:06:23] [WS] Connected!
+[00:06:23] [WS] Subscribed 63 NFO tokens
+[00:06:23] [WS] Subscribed NIFTY Spot
+[00:08:23] [WS] Closed
+[00:08:23] [WS] Reconnecting in 5s...
+[00:08:28] [WS] Connected!
+[00:08:28] [WS] Subscribed 63 NFO tokens
+[00:08:28] [WS] Subscribed NIFTY Spot
+[00:10:28] [WS] Closed
+[00:10:28] [WS] Reconnecting in 5s...
+[00:10:33] [WS] Connected!
+[00:10:33] [WS] Subscribed 63 NFO tokens
+[00:10:33] [WS] Subscribed NIFTY Spot
+[00:12:33] [WS] Closed
+[00:12:33] [WS] Reconnecting in 5s...
+[00:12:38] [WS] Connected!
+[00:12:38] [WS] Subscribed 63 NFO tokens
+[00:12:38] [WS] Subscribed NIFTY Spot
+[00:14:38] [WS] Closed
+[00:14:38] [WS] Reconnecting in 5s...
+[00:14:43] [WS] Connected!
+[00:14:43] [WS] Subscribed 63 NFO tokens
+[00:14:43] [WS] Subscribed NIFTY Spot
+[00:16:43] [WS] Closed
+[00:16:43] [WS] Reconnecting in 5s...
+[00:16:48] [WS] Connected!
+[00:16:48] [WS] Subscribed 63 NFO tokens
+[00:16:48] [WS] Subscribed NIFTY Spot
+[00:18:48] [WS] Closed
+[00:18:48] [WS] Reconnecting in 5s...
+[00:18:53] [WS] Connected!
+[00:18:53] [WS] Subscribed 63 NFO tokens
+[00:18:53] [WS] Subscribed NIFTY Spot
+[00:20:53] [WS] Closed
+[00:20:53] [WS] Reconnecting in 5s...
+[00:20:59] [WS] Connected!
+[00:20:59] [WS] Subscribed 63 NFO tokens
+[00:20:59] [WS] Subscribed NIFTY Spot
+[00:22:59] [WS] Closed
+[00:22:59] [WS] Reconnecting in 5s...
+[00:23:04] [WS] Connected!
+[00:23:04] [WS] Subscribed 63 NFO tokens
+[00:23:04] [WS] Subscribed NIFTY Spot
+[00:25:04] [WS] Closed
+[00:25:04] [WS] Reconnecting in 5s...
+[00:25:09] [WS] Connected!
+[00:25:09] [WS] Subscribed 63 NFO tokens
+[00:25:09] [WS] Subscribed NIFTY Spot
+[00:27:37] [WS] Closed
+[00:27:37] [WS] Reconnecting in 5s...
+[00:27:42] [WS] Connected!
+[00:27:42] [WS] Subscribed 63 NFO tokens
+[00:27:42] [WS] Subscribed NIFTY Spot
+[00:29:42] [WS] Closed
+[00:29:42] [WS] Reconnecting in 5s...
+[00:29:47] [WS] Connected!
+[00:29:47] [WS] Subscribed 63 NFO tokens
+[00:29:47] [WS] Subscribed NIFTY Spot
+[00:31:47] [WS] Closed
+[00:31:47] [WS] Reconnecting in 5s...
+[00:31:52] [WS] Connected!
+[00:31:52] [WS] Subscribed 63 NFO tokens
+[00:31:52] [WS] Subscribed NIFTY Spot
+[00:33:52] [WS] Closed
+[00:33:52] [WS] Reconnecting in 5s...
+[00:33:57] [WS] Connected!
+[00:33:57] [WS] Subscribed 63 NFO tokens
+[00:33:57] [WS] Subscribed NIFTY Spot
+[00:35:57] [WS] Closed
+[00:35:57] [WS] Reconnecting in 5s...
+[00:36:03] [WS] Connected!
+[00:36:03] [WS] Subscribed 63 NFO tokens
+[00:36:03] [WS] Subscribed NIFTY Spot
+[00:38:03] [WS] Closed
+[00:38:03] [WS] Reconnecting in 5s...
+[00:38:08] [WS] Connected!
+[00:38:08] [WS] Subscribed 63 NFO tokens
+[00:38:08] [WS] Subscribed NIFTY Spot
+[00:40:08] [WS] Closed
+[00:40:08] [WS] Reconnecting in 5s...
+[00:40:13] [WS] Connected!
+[00:40:13] [WS] Subscribed 63 NFO tokens
+[00:40:13] [WS] Subscribed NIFTY Spot
+[00:42:04] Server stopped.

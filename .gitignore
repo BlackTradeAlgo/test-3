@@ -1,0 +1,29 @@
+# Sensitive files
+angelone_tokens.json
+*.env
+.env*
+credentials*.json
+
+# OS files
+.DS_Store
+*/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs (optional - remove if you want to track logs)
+# logs/

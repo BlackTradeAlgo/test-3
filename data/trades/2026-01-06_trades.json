@@ -1,0 +1,1120 @@
+[
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T09:20:00.521127",
+    "minute": "09:19",
+    "strategy": "DEBIT_SPREAD_PUT",
+    "skip_reason": "Too early - trading starts at 09:20",
+    "ltp": 26328.6
+  },
+  {
+    "type": "ENTRY",
+    "timestamp": "2026-01-06T09:23:00.399598",
+    "minute": "09:22",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "strategy_type": "CREDIT",
+    "direction": "Bearish",
+    "regime": "DIRECTIONAL_RANGE",
+    "gex_mode": "SHORT_GAMMA",
+    "confidence": "LOW",
+    "ltp": 26323.0,
+    "strikes": {
+      "type": "CALL_CREDIT",
+      "sell": 26400,
+      "buy": 26450
+    },
+    "of_bias": "NEUTRAL",
+    "of_state": "ABSORPTION",
+    "risk_info": {
+      "max_risk": -3250,
+      "risk_per_lot": -3250,
+      "formula": "(Spread(50) - Premium(100)) x LotSize(65) x Lots(1)",
+      "strategy_type": "CREDIT",
+      "lots": 1,
+      "is_estimate": false
+    }
+  },
+  {
+    "type": "EXIT",
+    "timestamp": "2026-01-06T09:23:00.401287",
+    "minute": "09:22",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "exit_action": "FULL_EXIT",
+    "exit_reason": "WALL_BREAK_RISK",
+    "entry_minute": "09:22",
+    "ltp": 26323.0,
+    "pnl": null
+  },
+  {
+    "type": "ENTRY",
+    "timestamp": "2026-01-06T09:27:00.691549",
+    "minute": "09:26",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "strategy_type": "CREDIT",
+    "direction": "Bearish",
+    "regime": "DIRECTIONAL_RANGE",
+    "gex_mode": "SHORT_GAMMA",
+    "confidence": "LOW",
+    "ltp": 26322.2,
+    "strikes": {
+      "type": "CALL_CREDIT",
+      "sell": 26400,
+      "buy": 26450
+    },
+    "of_bias": "NEUTRAL",
+    "of_state": "NONE",
+    "risk_info": {
+      "max_risk": -3250,
+      "risk_per_lot": -3250,
+      "formula": "(Spread(50) - Premium(100)) x LotSize(65) x Lots(1)",
+      "strategy_type": "CREDIT",
+      "lots": 1,
+      "is_estimate": false
+    }
+  },
+  {
+    "type": "EXIT",
+    "timestamp": "2026-01-06T09:27:00.693699",
+    "minute": "09:26",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "exit_action": "FULL_EXIT",
+    "exit_reason": "WALL_BREAK_RISK",
+    "entry_minute": "09:26",
+    "ltp": 26322.2,
+    "pnl": null
+  },
+  {
+    "type": "ENTRY",
+    "timestamp": "2026-01-06T09:28:00.435378",
+    "minute": "09:27",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "strategy_type": "CREDIT",
+    "direction": "Bearish",
+    "regime": "DIRECTIONAL_RANGE",
+    "gex_mode": "SHORT_GAMMA",
+    "confidence": "LOW",
+    "ltp": 26319.8,
+    "strikes": {
+      "type": "CALL_CREDIT",
+      "sell": 26400,
+      "buy": 26450
+    },
+    "of_bias": "NEUTRAL",
+    "of_state": "NONE",
+    "risk_info": {
+      "max_risk": -3250,
+      "risk_per_lot": -3250,
+      "formula": "(Spread(50) - Premium(100)) x LotSize(65) x Lots(1)",
+      "strategy_type": "CREDIT",
+      "lots": 1,
+      "is_estimate": false
+    }
+  },
+  {
+    "type": "EXIT",
+    "timestamp": "2026-01-06T09:28:00.437086",
+    "minute": "09:27",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "exit_action": "FULL_EXIT",
+    "exit_reason": "WALL_BREAK_RISK",
+    "entry_minute": "09:27",
+    "ltp": 26319.8,
+    "pnl": null
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T09:37:00.101667",
+    "minute": "09:36",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "STRONG resistance -99 pts away",
+    "ltp": 26348.8
+  },
+  {
+    "type": "ENTRY",
+    "timestamp": "2026-01-06T09:38:00.479443",
+    "minute": "09:37",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "strategy_type": "CREDIT",
+    "direction": "Bearish",
+    "regime": "DIRECTIONAL_RANGE",
+    "gex_mode": "LONG_GAMMA",
+    "confidence": "LOW",
+    "ltp": 26335.0,
+    "strikes": {
+      "type": "CALL_CREDIT",
+      "sell": 26450,
+      "buy": 26500
+    },
+    "of_bias": "NEUTRAL",
+    "of_state": "NONE",
+    "risk_info": {
+      "max_risk": -3250,
+      "risk_per_lot": -3250,
+      "formula": "(Spread(50) - Premium(100)) x LotSize(65) x Lots(1)",
+      "strategy_type": "CREDIT",
+      "lots": 1,
+      "is_estimate": false
+    }
+  },
+  {
+    "type": "EXIT",
+    "timestamp": "2026-01-06T09:47:00.268736",
+    "minute": "09:46",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "exit_action": "FULL_EXIT",
+    "exit_reason": "OF_AGGRESSIVE_OPPOSITE",
+    "entry_minute": "09:37",
+    "ltp": 26340.3,
+    "pnl": null
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T09:48:00.300956",
+    "minute": "09:47",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "STRONG resistance -97 pts away",
+    "ltp": 26347.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T09:51:00.103525",
+    "minute": "09:50",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "STRONG resistance -101 pts away",
+    "ltp": 26350.9
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T09:57:00.292391",
+    "minute": "09:56",
+    "strategy": "DEBIT_SPREAD_CALL",
+    "skip_reason": "STRONG resistance -124 pts away",
+    "ltp": 26374.1
+  },
+  {
+    "type": "ENTRY",
+    "timestamp": "2026-01-06T10:02:00.570025",
+    "minute": "10:01",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "strategy_type": "CREDIT",
+    "direction": "Bearish",
+    "regime": "DIRECTIONAL_RANGE",
+    "gex_mode": "LONG_GAMMA",
+    "confidence": "LOW",
+    "ltp": 26387.2,
+    "strikes": {
+      "type": "CALL_CREDIT",
+      "sell": 26500,
+      "buy": 26550
+    },
+    "of_bias": "NEUTRAL",
+    "of_state": "NONE",
+    "risk_info": {
+      "max_risk": -3250,
+      "risk_per_lot": -3250,
+      "formula": "(Spread(50) - Premium(100)) x LotSize(65) x Lots(1)",
+      "strategy_type": "CREDIT",
+      "lots": 1,
+      "is_estimate": false
+    }
+  },
+  {
+    "type": "EXIT",
+    "timestamp": "2026-01-06T10:04:00.186844",
+    "minute": "10:03",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "exit_action": "FULL_EXIT",
+    "exit_reason": "OF_AGGRESSIVE_OPPOSITE",
+    "entry_minute": "10:01",
+    "ltp": 26390.0,
+    "pnl": null
+  },
+  {
+    "type": "ENTRY",
+    "timestamp": "2026-01-06T10:05:00.486310",
+    "minute": "10:04",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "strategy_type": "CREDIT",
+    "direction": "Bearish",
+    "regime": "DIRECTIONAL_RANGE",
+    "gex_mode": "LONG_GAMMA",
+    "confidence": "LOW",
+    "ltp": 26380.2,
+    "strikes": {
+      "type": "CALL_CREDIT",
+      "sell": 26500,
+      "buy": 26550
+    },
+    "of_bias": "NEUTRAL",
+    "of_state": "NONE",
+    "risk_info": {
+      "max_risk": -3250,
+      "risk_per_lot": -3250,
+      "formula": "(Spread(50) - Premium(100)) x LotSize(65) x Lots(1)",
+      "strategy_type": "CREDIT",
+      "lots": 1,
+      "is_estimate": false
+    }
+  },
+  {
+    "type": "EXIT",
+    "timestamp": "2026-01-06T10:06:00.434129",
+    "minute": "10:05",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "exit_action": "FULL_EXIT",
+    "exit_reason": "WALL_BREAK_RISK",
+    "entry_minute": "10:04",
+    "ltp": 26365.0,
+    "pnl": null
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:11:00.382974",
+    "minute": "10:10",
+    "strategy": "DEBIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26380.8
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:14:00.330423",
+    "minute": "10:13",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26377.2
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:27:00.335855",
+    "minute": "10:26",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26357.8
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:32:00.265078",
+    "minute": "10:31",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26356.3
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:33:00.362337",
+    "minute": "10:32",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26360.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:39:00.209019",
+    "minute": "10:38",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Opposite INITIATIVE - no CREDIT entry",
+    "ltp": 26339.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:40:00.288290",
+    "minute": "10:39",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26340.4
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:41:00.315377",
+    "minute": "10:40",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26331.1
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:42:00.187268",
+    "minute": "10:41",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26334.6
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:43:00.154024",
+    "minute": "10:42",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26339.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:46:00.340919",
+    "minute": "10:45",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26339.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:54:00.350263",
+    "minute": "10:53",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "STRONG resistance -88 pts away",
+    "ltp": 26338.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T10:59:00.145602",
+    "minute": "10:58",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26329.8
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:02:00.305378",
+    "minute": "11:01",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "STRONG resistance -75 pts away",
+    "ltp": 26325.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:05:00.078737",
+    "minute": "11:04",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "STRONG resistance -84 pts away",
+    "ltp": 26333.7
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:06:00.332805",
+    "minute": "11:05",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "STRONG resistance -86 pts away",
+    "ltp": 26336.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:09:00.289883",
+    "minute": "11:08",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "STRONG resistance -86 pts away",
+    "ltp": 26336.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:10:00.163667",
+    "minute": "11:09",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "STRONG resistance -83 pts away",
+    "ltp": 26333.3
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:16:00.275946",
+    "minute": "11:15",
+    "strategy": "DEBIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26306.3
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:21:00.467815",
+    "minute": "11:20",
+    "strategy": "DEBIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26275.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:22:00.298805",
+    "minute": "11:21",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26271.2
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:23:00.393052",
+    "minute": "11:22",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26277.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:32:00.936504",
+    "minute": "11:31",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26290.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:46:00.309096",
+    "minute": "11:45",
+    "strategy": "DEBIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26308.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:52:01.057289",
+    "minute": "11:51",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26315.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:53:00.088639",
+    "minute": "11:52",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26310.6
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:57:00.145948",
+    "minute": "11:56",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26306.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:58:00.278465",
+    "minute": "11:57",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26303.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T11:59:00.185678",
+    "minute": "11:58",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26300.9
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:04:00.137775",
+    "minute": "12:03",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26310.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:07:00.286957",
+    "minute": "12:06",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26302.7
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:08:00.491583",
+    "minute": "12:07",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26296.9
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:09:00.201778",
+    "minute": "12:08",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26294.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:10:00.746881",
+    "minute": "12:09",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26293.7
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:13:00.320678",
+    "minute": "12:12",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26295.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:17:00.159529",
+    "minute": "12:16",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26297.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:18:00.203080",
+    "minute": "12:17",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26293.2
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:19:00.221839",
+    "minute": "12:18",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26298.9
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:20:00.332679",
+    "minute": "12:19",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26293.3
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:23:00.214045",
+    "minute": "12:22",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26290.9
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:24:00.286502",
+    "minute": "12:23",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26288.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:25:00.309167",
+    "minute": "12:24",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26288.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:26:00.376849",
+    "minute": "12:25",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26288.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:27:00.331242",
+    "minute": "12:26",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26287.4
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:32:00.296427",
+    "minute": "12:31",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26294.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:35:00.493453",
+    "minute": "12:34",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26291.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:40:00.274686",
+    "minute": "12:39",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26291.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:41:00.405233",
+    "minute": "12:40",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26296.1
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:45:00.260465",
+    "minute": "12:44",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26294.1
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:48:00.586547",
+    "minute": "12:47",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26299.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:49:00.294634",
+    "minute": "12:48",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26291.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T12:50:00.348674",
+    "minute": "12:49",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26291.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:00:00.313057",
+    "minute": "12:59",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26312.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:01:00.259324",
+    "minute": "13:00",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26310.1
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:04:00.313540",
+    "minute": "13:03",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26303.3
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:09:00.394317",
+    "minute": "13:08",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26320.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:10:00.287195",
+    "minute": "13:09",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26315.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:11:00.373895",
+    "minute": "13:10",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26310.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:12:00.151219",
+    "minute": "13:11",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26319.4
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:13:00.258679",
+    "minute": "13:12",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26315.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:14:00.407495",
+    "minute": "13:13",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26307.1
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:15:00.428461",
+    "minute": "13:14",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26303.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:16:00.477062",
+    "minute": "13:15",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26297.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:17:00.292565",
+    "minute": "13:16",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26295.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:18:00.268475",
+    "minute": "13:17",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26295.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:19:00.274216",
+    "minute": "13:18",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26291.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:25:00.281643",
+    "minute": "13:24",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26291.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:26:00.286036",
+    "minute": "13:25",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26291.2
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:27:00.375963",
+    "minute": "13:26",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26290.4
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:32:00.507170",
+    "minute": "13:31",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26285.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:33:00.299831",
+    "minute": "13:32",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26283.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:34:00.230283",
+    "minute": "13:33",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26280.4
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:42:00.364548",
+    "minute": "13:41",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26285.1
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:43:00.280967",
+    "minute": "13:42",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26285.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:46:00.287480",
+    "minute": "13:45",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26288.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:47:00.413281",
+    "minute": "13:46",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26287.5
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:48:00.509328",
+    "minute": "13:47",
+    "strategy": "CREDIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26295.9
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:54:00.439528",
+    "minute": "13:53",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26281.4
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T13:55:00.343154",
+    "minute": "13:54",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26281.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:05:00.128504",
+    "minute": "14:04",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26280.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:10:00.435628",
+    "minute": "14:09",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26263.3
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:11:00.132261",
+    "minute": "14:10",
+    "strategy": "DEBIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26260.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:14:00.278695",
+    "minute": "14:13",
+    "strategy": "DEBIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26260.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:19:00.337472",
+    "minute": "14:18",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26263.5
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:20:00.852835",
+    "minute": "14:19",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26261.7
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:21:00.136295",
+    "minute": "14:20",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26259.6
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:22:00.516550",
+    "minute": "14:21",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26259.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:30:00.301555",
+    "minute": "14:29",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26272.4
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:34:00.389802",
+    "minute": "14:33",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26267.6
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:39:00.413753",
+    "minute": "14:38",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26267.2
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:43:00.237962",
+    "minute": "14:42",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26279.8
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:46:00.363463",
+    "minute": "14:45",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26282.1
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T14:53:00.514959",
+    "minute": "14:52",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26280.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:09:00.495512",
+    "minute": "15:08",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26291.9
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:10:00.350542",
+    "minute": "15:09",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26287.4
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:13:00.444074",
+    "minute": "15:12",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26283.4
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:14:00.477864",
+    "minute": "15:13",
+    "strategy": "DEBIT_SPREAD_PUT",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26283.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:15:00.308279",
+    "minute": "15:14",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26280.3
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:16:00.259241",
+    "minute": "15:15",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Max trades (6) reached for today",
+    "ltp": 26281.1
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:17:00.370087",
+    "minute": "15:16",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Too late - no new trades after 15:15",
+    "ltp": 26280.3
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:22:00.448461",
+    "minute": "15:21",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Too late - no new trades after 15:15",
+    "ltp": 26285.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:23:00.503156",
+    "minute": "15:22",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Too late - no new trades after 15:15",
+    "ltp": 26282.5
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:26:00.230264",
+    "minute": "15:25",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Too late - no new trades after 15:15",
+    "ltp": 26282.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:29:00.168252",
+    "minute": "15:28",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Too late - no new trades after 15:15",
+    "ltp": 26282.0
+  },
+  {
+    "type": "SKIP",
+    "timestamp": "2026-01-06T15:30:00.404074",
+    "minute": "15:29",
+    "strategy": "CREDIT_SPREAD_CALL",
+    "skip_reason": "Too late - no new trades after 15:15",
+    "ltp": 26281.9
+  },
+  {
+    "type": "DAILY_SUMMARY",
+    "timestamp": "2026-01-06T15:31:32.395855",
+    "date": "2026-01-06",
+    "daily_pnl": 0.0,
+    "trade_count": 6,
+    "consecutive_losses": 0,
+    "was_locked": false,
+    "lock_reason": null
+  }
+]

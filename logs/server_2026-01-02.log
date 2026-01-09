@@ -1,0 +1,939 @@
+[09:07:51] ============================================================
+[09:07:51]                      NIFTY DATA SERVER                      
+[09:07:51] ============================================================
+[09:07:52] Spot: 26155.1
+[09:07:52] ATM: 26150
+[09:07:56] Expiry: 06JAN2026
+[09:07:56] Futures: NIFTY27JAN26FUT (49229)
+[09:07:56] Options: 31 CE + 31 PE
+[09:07:56] Total tokens: 64
+[09:07:56] Starting WebSocket...
+[09:07:56] [WS] Connected!
+[09:07:56] [WS] Subscribed 63 NFO tokens
+[09:07:56] [WS] Subscribed NIFTY Spot
+[09:07:59] Starting IV Fetch thread (Greeks calculated on tick)...
+[09:07:59] [IV Fetch] Thread started (interval: 1.5s) - Greeks calculated on each tick
+[09:07:59] ============================================================
+[09:07:59]            SERVER RUNNING: http://127.0.0.1:1212            
+[09:07:59] ============================================================
+[09:07:59] Endpoints:
+[09:07:59]   /health       - Health check
+[09:07:59]   /spot         - NIFTY spot
+[09:07:59]   /futures      - NIFTY futures + depth
+[09:07:59]   /options      - All options by strike
+[09:07:59]   /options/24000- Specific strike
+[09:07:59]   /greeks       - Greeks (real-time, calculated on tick)
+[09:07:59]   /greeks/24000 - Greeks for strike
+[09:07:59]   /tick         - Latest tick
+[09:07:59]   /all          - All data
+[09:07:59]   /status       - Server status
+[09:07:59]   /meta         - Expiry, ATM, strikes
+[09:07:59] ============================================================
+[09:07:59] [IV Fetch] No data - Market may be closed
+[09:08:04] Server stopped.
+[09:15:03] ============================================================
+[09:15:03]                      NIFTY DATA SERVER                      
+[09:15:03] ============================================================
+[09:15:04] Spot: 26152.85
+[09:15:04] ATM: 26150
+[09:15:04] Expiry: 06JAN2026
+[09:15:04] Futures: NIFTY27JAN26FUT (49229)
+[09:15:04] Options: 31 CE + 31 PE
+[09:15:04] Total tokens: 64
+[09:15:04] Starting WebSocket...
+[09:15:04] [WS] Connected!
+[09:15:04] [WS] Subscribed 63 NFO tokens
+[09:15:04] [WS] Subscribed NIFTY Spot
+[09:15:07] Starting IV Fetch thread (Greeks calculated on tick)...
+[09:15:07] [IV Fetch] Thread started (interval: 1.5s) - Greeks calculated on each tick
+[09:15:07] ============================================================
+[09:15:07]            SERVER RUNNING: http://127.0.0.1:1212            
+[09:15:07] ============================================================
+[09:15:07] Endpoints:
+[09:15:07]   /health       - Health check
+[09:15:07]   /spot         - NIFTY spot
+[09:15:07]   /futures      - NIFTY futures + depth
+[09:15:07]   /options      - All options by strike
+[09:15:07]   /options/24000- Specific strike
+[09:15:07]   /greeks       - Greeks (real-time, calculated on tick)
+[09:15:07]   /greeks/24000 - Greeks for strike
+[09:15:07]   /tick         - Latest tick
+[09:15:07]   /all          - All data
+[09:15:07]   /status       - Server status
+[09:15:07]   /meta         - Expiry, ATM, strikes
+[09:15:07] ============================================================
+[09:15:38] [IV Fetch] Updated IV for 77 strikes
+[09:16:10] [IV Fetch] Updated IV for 78 strikes
+[09:16:42] [IV Fetch] Updated IV for 78 strikes
+[09:17:15] [IV Fetch] Updated IV for 78 strikes
+[09:17:47] [IV Fetch] Updated IV for 79 strikes
+[09:18:19] [IV Fetch] Updated IV for 79 strikes
+[09:18:51] [IV Fetch] Updated IV for 80 strikes
+[09:19:23] [IV Fetch] Updated IV for 80 strikes
+[09:19:56] [IV Fetch] Updated IV for 80 strikes
+[09:20:28] [IV Fetch] Updated IV for 80 strikes
+[09:21:01] [IV Fetch] Updated IV for 80 strikes
+[09:21:34] [IV Fetch] Updated IV for 80 strikes
+[09:22:06] [IV Fetch] Updated IV for 80 strikes
+[09:22:38] [IV Fetch] Updated IV for 80 strikes
+[09:23:10] [IV Fetch] Updated IV for 80 strikes
+[09:23:42] [IV Fetch] Updated IV for 80 strikes
+[09:24:14] [IV Fetch] Updated IV for 80 strikes
+[09:24:46] [IV Fetch] Updated IV for 80 strikes
+[09:25:19] [IV Fetch] Updated IV for 80 strikes
+[09:25:51] [IV Fetch] Updated IV for 80 strikes
+[09:26:23] [IV Fetch] Updated IV for 80 strikes
+[09:26:55] [IV Fetch] Updated IV for 80 strikes
+[09:27:00] Server stopped.
+[09:27:04] ============================================================
+[09:27:04]                      NIFTY DATA SERVER                      
+[09:27:04] ============================================================
+[09:27:04] Spot: 26193.65
+[09:27:04] ATM: 26200
+[09:27:05] Expiry: 06JAN2026
+[09:27:05] Futures: NIFTY27JAN26FUT (49229)
+[09:27:05] Options: 31 CE + 31 PE
+[09:27:05] Total tokens: 64
+[09:27:05] Starting WebSocket...
+[09:27:05] [WS] Connected!
+[09:27:05] [WS] Subscribed 63 NFO tokens
+[09:27:05] [WS] Subscribed NIFTY Spot
+[09:27:08] Starting IV Fetch thread (Greeks calculated on tick)...
+[09:27:08] [IV Fetch] Thread started (interval: 1.5s) - Greeks calculated on each tick
+[09:27:08] ============================================================
+[09:27:08]            SERVER RUNNING: http://127.0.0.1:1212            
+[09:27:08] ============================================================
+[09:27:08] Endpoints:
+[09:27:08]   /health       - Health check
+[09:27:08]   /spot         - NIFTY spot
+[09:27:08]   /futures      - NIFTY futures + depth
+[09:27:08]   /options      - All options by strike
+[09:27:08]   /options/24000- Specific strike
+[09:27:08]   /greeks       - Greeks (real-time, calculated on tick)
+[09:27:08]   /greeks/24000 - Greeks for strike
+[09:27:08]   /tick         - Latest tick
+[09:27:08]   /all          - All data
+[09:27:08]   /status       - Server status
+[09:27:08]   /meta         - Expiry, ATM, strikes
+[09:27:08] ============================================================
+[09:27:38] [IV Fetch] Updated IV for 80 strikes
+[09:28:10] [IV Fetch] Updated IV for 80 strikes
+[09:28:43] [IV Fetch] Updated IV for 80 strikes
+[09:29:15] [IV Fetch] Updated IV for 80 strikes
+[09:29:47] [IV Fetch] Updated IV for 80 strikes
+[09:30:19] [IV Fetch] Updated IV for 80 strikes
+[09:30:52] [IV Fetch] Updated IV for 80 strikes
+[09:31:24] [IV Fetch] Updated IV for 80 strikes
+[09:31:56] [IV Fetch] Updated IV for 80 strikes
+[09:32:28] [IV Fetch] Updated IV for 80 strikes
+[09:33:00] [IV Fetch] Updated IV for 80 strikes
+[09:33:33] [IV Fetch] Updated IV for 80 strikes
+[09:34:05] [IV Fetch] Updated IV for 80 strikes
+[09:34:37] [IV Fetch] Updated IV for 80 strikes
+[09:35:09] [IV Fetch] Updated IV for 80 strikes
+[09:35:41] [IV Fetch] Updated IV for 80 strikes
+[09:36:13] [IV Fetch] Updated IV for 80 strikes
+[09:36:46] [IV Fetch] Updated IV for 80 strikes
+[09:37:18] [IV Fetch] Updated IV for 80 strikes
+[09:37:50] [IV Fetch] Updated IV for 80 strikes
+[09:38:22] [IV Fetch] Updated IV for 80 strikes
+[09:38:54] [IV Fetch] Updated IV for 80 strikes
+[09:39:27] [IV Fetch] Updated IV for 80 strikes
+[09:39:59] [IV Fetch] Updated IV for 80 strikes
+[09:40:31] [IV Fetch] Updated IV for 80 strikes
+[09:41:03] [IV Fetch] Updated IV for 80 strikes
+[09:41:35] [IV Fetch] Updated IV for 80 strikes
+[09:42:08] [IV Fetch] Updated IV for 80 strikes
+[09:42:41] [IV Fetch] Updated IV for 80 strikes
+[09:43:13] [IV Fetch] Updated IV for 80 strikes
+[09:43:45] [IV Fetch] Updated IV for 80 strikes
+[09:44:18] [IV Fetch] Updated IV for 80 strikes
+[09:44:50] [IV Fetch] Updated IV for 80 strikes
+[09:45:22] [IV Fetch] Updated IV for 80 strikes
+[09:45:54] [IV Fetch] Updated IV for 80 strikes
+[09:46:26] [IV Fetch] Updated IV for 80 strikes
+[09:46:59] [IV Fetch] Updated IV for 80 strikes
+[09:47:31] [IV Fetch] Updated IV for 80 strikes
+[09:48:03] [IV Fetch] Updated IV for 80 strikes
+[09:48:36] [IV Fetch] Updated IV for 80 strikes
+[09:49:08] [IV Fetch] Updated IV for 80 strikes
+[09:49:40] [IV Fetch] Updated IV for 80 strikes
+[09:50:12] [IV Fetch] Updated IV for 80 strikes
+[09:50:44] [IV Fetch] Updated IV for 80 strikes
+[09:51:17] [IV Fetch] Updated IV for 80 strikes
+[09:51:49] [IV Fetch] Updated IV for 80 strikes
+[09:52:21] [IV Fetch] Updated IV for 80 strikes
+[09:52:53] [IV Fetch] Updated IV for 80 strikes
+[09:53:29] [IV Fetch] Updated IV for 80 strikes
+[09:54:01] [IV Fetch] Updated IV for 80 strikes
+[09:54:33] [IV Fetch] Updated IV for 80 strikes
+[09:55:05] [IV Fetch] Updated IV for 80 strikes
+[09:55:38] [IV Fetch] Updated IV for 80 strikes
+[09:56:10] [IV Fetch] Updated IV for 80 strikes
+[09:56:42] [IV Fetch] Updated IV for 80 strikes
+[09:57:14] [IV Fetch] Updated IV for 80 strikes
+[09:57:46] [IV Fetch] Updated IV for 80 strikes
+[09:58:19] [IV Fetch] Updated IV for 80 strikes
+[09:58:51] [IV Fetch] Updated IV for 80 strikes
+[09:59:23] [IV Fetch] Updated IV for 80 strikes
+[09:59:55] [IV Fetch] Updated IV for 80 strikes
+[10:00:28] [IV Fetch] Updated IV for 80 strikes
+[10:01:00] [IV Fetch] Updated IV for 80 strikes
+[10:01:33] [IV Fetch] Updated IV for 80 strikes
+[10:02:05] [IV Fetch] Updated IV for 80 strikes
+[10:02:37] [IV Fetch] Updated IV for 80 strikes
+[10:03:09] [IV Fetch] Updated IV for 80 strikes
+[10:03:41] [IV Fetch] Updated IV for 80 strikes
+[10:04:14] [IV Fetch] Updated IV for 80 strikes
+[10:04:46] [IV Fetch] Updated IV for 80 strikes
+[10:05:18] [IV Fetch] Updated IV for 80 strikes
+[10:05:50] [IV Fetch] Updated IV for 80 strikes
+[10:06:23] [IV Fetch] Updated IV for 80 strikes
+[10:06:55] [IV Fetch] Updated IV for 80 strikes
+[10:07:27] [IV Fetch] Updated IV for 80 strikes
+[10:08:00] [IV Fetch] Updated IV for 80 strikes
+[10:08:32] [IV Fetch] Updated IV for 80 strikes
+[10:09:04] [IV Fetch] Updated IV for 80 strikes
+[10:09:37] [IV Fetch] Updated IV for 80 strikes
+[10:10:09] [IV Fetch] Updated IV for 80 strikes
+[10:10:41] [IV Fetch] Updated IV for 80 strikes
+[10:11:13] [IV Fetch] Updated IV for 80 strikes
+[10:11:45] [IV Fetch] Updated IV for 80 strikes
+[10:12:17] [IV Fetch] Updated IV for 80 strikes
+[10:12:50] [IV Fetch] Updated IV for 80 strikes
+[10:13:22] [IV Fetch] Updated IV for 80 strikes
+[10:13:54] [IV Fetch] Updated IV for 80 strikes
+[10:14:27] [IV Fetch] Updated IV for 80 strikes
+[10:14:59] [IV Fetch] Updated IV for 80 strikes
+[10:15:31] [IV Fetch] Updated IV for 80 strikes
+[10:16:03] [IV Fetch] Updated IV for 80 strikes
+[10:16:35] [IV Fetch] Updated IV for 80 strikes
+[10:17:08] [IV Fetch] Updated IV for 80 strikes
+[10:17:40] [IV Fetch] Updated IV for 80 strikes
+[10:18:12] [IV Fetch] Updated IV for 80 strikes
+[10:18:44] [IV Fetch] Updated IV for 80 strikes
+[10:19:17] [IV Fetch] Updated IV for 80 strikes
+[10:19:49] [IV Fetch] Updated IV for 80 strikes
+[10:20:21] [IV Fetch] Updated IV for 80 strikes
+[10:20:53] [IV Fetch] Updated IV for 80 strikes
+[10:21:26] [IV Fetch] Updated IV for 80 strikes
+[10:21:58] [IV Fetch] Updated IV for 80 strikes
+[10:22:30] [IV Fetch] Updated IV for 80 strikes
+[10:23:02] [IV Fetch] Updated IV for 80 strikes
+[10:23:35] [IV Fetch] Updated IV for 80 strikes
+[10:24:07] [IV Fetch] Updated IV for 80 strikes
+[10:24:39] [IV Fetch] Updated IV for 80 strikes
+[10:25:11] [IV Fetch] Updated IV for 80 strikes
+[10:25:44] [IV Fetch] Updated IV for 80 strikes
+[10:26:16] [IV Fetch] Updated IV for 80 strikes
+[10:26:48] [IV Fetch] Updated IV for 80 strikes
+[10:27:20] [IV Fetch] Updated IV for 80 strikes
+[10:27:53] [IV Fetch] Updated IV for 80 strikes
+[10:28:25] [IV Fetch] Updated IV for 80 strikes
+[10:28:57] [IV Fetch] Updated IV for 80 strikes
+[10:29:29] [IV Fetch] Updated IV for 80 strikes
+[10:30:01] [IV Fetch] Updated IV for 80 strikes
+[10:30:34] [IV Fetch] Updated IV for 80 strikes
+[10:31:06] [IV Fetch] Updated IV for 80 strikes
+[10:31:38] [IV Fetch] Updated IV for 80 strikes
+[10:32:10] [IV Fetch] Updated IV for 80 strikes
+[10:32:43] [IV Fetch] Updated IV for 80 strikes
+[10:33:15] [IV Fetch] Updated IV for 80 strikes
+[10:33:47] [IV Fetch] Updated IV for 80 strikes
+[10:34:19] [IV Fetch] Updated IV for 80 strikes
+[10:34:51] [IV Fetch] Updated IV for 80 strikes
+[10:35:24] [IV Fetch] Updated IV for 80 strikes
+[10:35:56] [IV Fetch] Updated IV for 80 strikes
+[10:36:28] [IV Fetch] Updated IV for 80 strikes
+[10:37:01] [IV Fetch] Updated IV for 80 strikes
+[10:37:33] [IV Fetch] Updated IV for 80 strikes
+[10:38:05] [IV Fetch] Updated IV for 80 strikes
+[10:38:38] [IV Fetch] Updated IV for 80 strikes
+[10:39:10] [IV Fetch] Updated IV for 80 strikes
+[10:39:42] [IV Fetch] Updated IV for 80 strikes
+[10:40:14] [IV Fetch] Updated IV for 80 strikes
+[10:40:47] [IV Fetch] Updated IV for 80 strikes
+[10:41:19] [IV Fetch] Updated IV for 80 strikes
+[10:41:51] [IV Fetch] Updated IV for 80 strikes
+[10:42:23] [IV Fetch] Updated IV for 80 strikes
+[10:42:55] [IV Fetch] Updated IV for 80 strikes
+[10:43:29] [IV Fetch] Updated IV for 80 strikes
+[10:44:01] [IV Fetch] Updated IV for 80 strikes
+[10:44:34] [IV Fetch] Updated IV for 80 strikes
+[10:45:06] [IV Fetch] Updated IV for 80 strikes
+[10:45:38] [IV Fetch] Updated IV for 80 strikes
+[10:46:10] [IV Fetch] Updated IV for 80 strikes
+[10:46:42] [IV Fetch] Updated IV for 80 strikes
+[10:47:15] [IV Fetch] Updated IV for 80 strikes
+[10:47:47] [IV Fetch] Updated IV for 80 strikes
+[10:48:19] [IV Fetch] Updated IV for 80 strikes
+[10:48:52] [IV Fetch] Updated IV for 80 strikes
+[10:49:24] [IV Fetch] Updated IV for 80 strikes
+[10:49:56] [IV Fetch] Updated IV for 80 strikes
+[10:50:29] [IV Fetch] Updated IV for 80 strikes
+[10:51:01] [IV Fetch] Updated IV for 80 strikes
+[10:51:33] [IV Fetch] Updated IV for 80 strikes
+[10:52:06] [IV Fetch] Updated IV for 80 strikes
+[10:52:38] [IV Fetch] Updated IV for 80 strikes
+[10:53:10] [IV Fetch] Updated IV for 80 strikes
+[10:53:42] [IV Fetch] Updated IV for 80 strikes
+[10:54:15] [IV Fetch] Updated IV for 80 strikes
+[10:54:47] [IV Fetch] Updated IV for 80 strikes
+[10:55:19] [IV Fetch] Updated IV for 80 strikes
+[10:55:52] [IV Fetch] Updated IV for 80 strikes
+[10:56:24] [IV Fetch] Updated IV for 80 strikes
+[10:56:56] [IV Fetch] Updated IV for 80 strikes
+[10:57:28] [IV Fetch] Updated IV for 80 strikes
+[10:58:01] [IV Fetch] Updated IV for 80 strikes
+[10:58:33] [IV Fetch] Updated IV for 80 strikes
+[10:59:06] [IV Fetch] Updated IV for 80 strikes
+[10:59:39] [IV Fetch] Updated IV for 80 strikes
+[11:00:11] [IV Fetch] Updated IV for 80 strikes
+[11:00:43] [IV Fetch] Updated IV for 80 strikes
+[11:01:15] [IV Fetch] Updated IV for 80 strikes
+[11:01:48] [IV Fetch] Updated IV for 80 strikes
+[11:02:20] [IV Fetch] Updated IV for 80 strikes
+[11:02:52] [IV Fetch] Updated IV for 80 strikes
+[11:03:25] [IV Fetch] Updated IV for 80 strikes
+[11:03:57] [IV Fetch] Updated IV for 80 strikes
+[11:04:30] [IV Fetch] Updated IV for 80 strikes
+[11:05:02] [IV Fetch] Updated IV for 80 strikes
+[11:05:34] [IV Fetch] Updated IV for 80 strikes
+[11:06:07] [IV Fetch] Updated IV for 80 strikes
+[11:06:39] [IV Fetch] Updated IV for 80 strikes
+[11:07:11] [IV Fetch] Updated IV for 80 strikes
+[11:07:43] [IV Fetch] Updated IV for 80 strikes
+[11:08:16] [IV Fetch] Updated IV for 80 strikes
+[11:08:48] [IV Fetch] Updated IV for 80 strikes
+[11:09:20] [IV Fetch] Updated IV for 80 strikes
+[11:09:52] [IV Fetch] Updated IV for 80 strikes
+[11:10:24] [IV Fetch] Updated IV for 80 strikes
+[11:10:57] [IV Fetch] Updated IV for 80 strikes
+[11:11:29] [IV Fetch] Updated IV for 80 strikes
+[11:12:01] [IV Fetch] Updated IV for 80 strikes
+[11:12:33] [IV Fetch] Updated IV for 80 strikes
+[11:13:05] [IV Fetch] Updated IV for 80 strikes
+[11:13:38] [IV Fetch] Updated IV for 80 strikes
+[11:14:10] [IV Fetch] Updated IV for 80 strikes
+[11:14:42] [IV Fetch] Updated IV for 80 strikes
+[11:15:14] [IV Fetch] Updated IV for 80 strikes
+[11:15:46] [IV Fetch] Updated IV for 80 strikes
+[11:16:19] [IV Fetch] Updated IV for 80 strikes
+[11:16:54] [IV Fetch] Updated IV for 80 strikes
+[11:17:26] [IV Fetch] Updated IV for 80 strikes
+[11:17:58] [IV Fetch] Updated IV for 80 strikes
+[11:18:31] [IV Fetch] Updated IV for 80 strikes
+[11:19:03] [IV Fetch] Updated IV for 80 strikes
+[11:19:35] [IV Fetch] Updated IV for 80 strikes
+[11:20:08] [IV Fetch] Updated IV for 80 strikes
+[11:20:40] [IV Fetch] Updated IV for 80 strikes
+[11:21:12] [IV Fetch] Updated IV for 80 strikes
+[11:21:44] [IV Fetch] Updated IV for 80 strikes
+[11:22:17] [IV Fetch] Updated IV for 80 strikes
+[11:22:49] [IV Fetch] Updated IV for 80 strikes
+[11:23:21] [IV Fetch] Updated IV for 80 strikes
+[11:23:54] [IV Fetch] Updated IV for 80 strikes
+[11:24:26] [IV Fetch] Updated IV for 80 strikes
+[11:24:58] [IV Fetch] Updated IV for 80 strikes
+[11:25:31] [IV Fetch] Updated IV for 80 strikes
+[11:26:03] [IV Fetch] Updated IV for 80 strikes
+[11:26:35] [IV Fetch] Updated IV for 80 strikes
+[11:27:07] [IV Fetch] Updated IV for 80 strikes
+[11:27:40] [IV Fetch] Updated IV for 80 strikes
+[11:28:12] [IV Fetch] Updated IV for 80 strikes
+[11:28:44] [IV Fetch] Updated IV for 80 strikes
+[11:29:16] [IV Fetch] Updated IV for 80 strikes
+[11:29:49] [IV Fetch] Updated IV for 80 strikes
+[11:30:21] [IV Fetch] Updated IV for 80 strikes
+[11:30:53] [IV Fetch] Updated IV for 80 strikes
+[11:31:26] [IV Fetch] Updated IV for 80 strikes
+[11:31:58] [IV Fetch] Updated IV for 80 strikes
+[11:32:30] [IV Fetch] Updated IV for 80 strikes
+[11:33:02] [IV Fetch] Updated IV for 80 strikes
+[11:33:35] [IV Fetch] Updated IV for 80 strikes
+[11:34:07] [IV Fetch] Updated IV for 80 strikes
+[11:34:39] [IV Fetch] Updated IV for 80 strikes
+[11:35:12] [IV Fetch] Updated IV for 80 strikes
+[11:35:44] [IV Fetch] Updated IV for 80 strikes
+[11:36:16] [IV Fetch] Updated IV for 80 strikes
+[11:36:49] [IV Fetch] Updated IV for 80 strikes
+[11:37:21] [IV Fetch] Updated IV for 80 strikes
+[11:37:53] [IV Fetch] Updated IV for 80 strikes
+[11:38:26] [IV Fetch] Updated IV for 80 strikes
+[11:38:58] [IV Fetch] Updated IV for 80 strikes
+[11:39:30] [IV Fetch] Updated IV for 80 strikes
+[11:40:03] [IV Fetch] Updated IV for 80 strikes
+[11:40:39] [IV Fetch] Updated IV for 80 strikes
+[11:41:12] [IV Fetch] Updated IV for 80 strikes
+[11:41:45] [IV Fetch] Updated IV for 80 strikes
+[11:42:18] [IV Fetch] Updated IV for 80 strikes
+[11:42:51] [IV Fetch] Updated IV for 80 strikes
+[11:43:23] [IV Fetch] Updated IV for 80 strikes
+[11:43:56] [IV Fetch] Updated IV for 80 strikes
+[11:44:28] [IV Fetch] Updated IV for 80 strikes
+[11:45:00] [IV Fetch] Updated IV for 80 strikes
+[11:45:33] [IV Fetch] Updated IV for 80 strikes
+[11:46:05] [IV Fetch] Updated IV for 80 strikes
+[11:46:37] [IV Fetch] Updated IV for 80 strikes
+[11:47:13] [IV Fetch] Updated IV for 80 strikes
+[11:47:45] [IV Fetch] Updated IV for 80 strikes
+[11:48:18] [IV Fetch] Updated IV for 80 strikes
+[11:48:51] [IV Fetch] Updated IV for 80 strikes
+[11:49:24] [IV Fetch] Updated IV for 80 strikes
+[11:49:56] [IV Fetch] Updated IV for 80 strikes
+[11:50:28] [IV Fetch] Updated IV for 80 strikes
+[11:51:01] [IV Fetch] Updated IV for 80 strikes
+[11:51:33] [IV Fetch] Updated IV for 80 strikes
+[11:52:05] [IV Fetch] Updated IV for 80 strikes
+[11:52:37] [IV Fetch] Updated IV for 80 strikes
+[11:53:10] [IV Fetch] Updated IV for 80 strikes
+[11:53:42] [IV Fetch] Updated IV for 80 strikes
+[11:54:14] [IV Fetch] Updated IV for 80 strikes
+[11:54:46] [IV Fetch] Updated IV for 80 strikes
+[11:55:19] [IV Fetch] Updated IV for 80 strikes
+[11:55:51] [IV Fetch] Updated IV for 80 strikes
+[11:56:23] [IV Fetch] Updated IV for 80 strikes
+[11:56:55] [IV Fetch] Updated IV for 80 strikes
+[11:57:28] [IV Fetch] Updated IV for 80 strikes
+[11:58:00] [IV Fetch] Updated IV for 80 strikes
+[11:58:32] [IV Fetch] Updated IV for 80 strikes
+[11:59:04] [IV Fetch] Updated IV for 80 strikes
+[11:59:37] [IV Fetch] Updated IV for 80 strikes
+[12:00:10] [IV Fetch] Updated IV for 80 strikes
+[12:00:45] [IV Fetch] No data - Market may be closed
+[12:01:15] [IV Fetch] Resumed - Market data available
+[12:01:20] [IV Fetch] Updated IV for 80 strikes
+[12:01:52] [IV Fetch] Updated IV for 80 strikes
+[12:02:24] [IV Fetch] Updated IV for 80 strikes
+[12:02:57] [IV Fetch] Updated IV for 80 strikes
+[12:03:29] [IV Fetch] Updated IV for 80 strikes
+[12:04:01] [IV Fetch] Updated IV for 80 strikes
+[12:04:33] [IV Fetch] Updated IV for 80 strikes
+[12:05:06] [IV Fetch] Updated IV for 80 strikes
+[12:05:38] [IV Fetch] Updated IV for 80 strikes
+[12:06:11] [IV Fetch] Updated IV for 80 strikes
+[12:06:44] [IV Fetch] Updated IV for 80 strikes
+[12:07:19] [IV Fetch] Updated IV for 80 strikes
+[12:07:52] [IV Fetch] Updated IV for 80 strikes
+[12:08:24] [IV Fetch] Updated IV for 80 strikes
+[12:08:57] [IV Fetch] Updated IV for 80 strikes
+[12:09:29] [IV Fetch] Updated IV for 80 strikes
+[12:10:01] [IV Fetch] Updated IV for 80 strikes
+[12:10:34] [IV Fetch] Updated IV for 80 strikes
+[12:11:06] [IV Fetch] Updated IV for 80 strikes
+[12:11:38] [IV Fetch] Updated IV for 80 strikes
+[12:12:10] [IV Fetch] Updated IV for 80 strikes
+[12:12:43] [IV Fetch] Updated IV for 80 strikes
+[12:13:15] [IV Fetch] Updated IV for 80 strikes
+[12:13:48] [IV Fetch] Updated IV for 80 strikes
+[12:14:20] [IV Fetch] Updated IV for 80 strikes
+[12:14:52] [IV Fetch] Updated IV for 80 strikes
+[12:15:25] [IV Fetch] Updated IV for 80 strikes
+[12:15:57] [IV Fetch] Updated IV for 80 strikes
+[12:16:29] [IV Fetch] Updated IV for 80 strikes
+[12:17:01] [IV Fetch] Updated IV for 80 strikes
+[12:17:34] [IV Fetch] Updated IV for 80 strikes
+[12:18:06] [IV Fetch] Updated IV for 80 strikes
+[12:18:38] [IV Fetch] Updated IV for 80 strikes
+[12:19:14] [IV Fetch] Updated IV for 80 strikes
+[12:19:46] [IV Fetch] Updated IV for 80 strikes
+[12:20:18] [IV Fetch] Updated IV for 80 strikes
+[12:20:51] [IV Fetch] Updated IV for 80 strikes
+[12:21:23] [IV Fetch] Updated IV for 80 strikes
+[12:21:55] [IV Fetch] Updated IV for 80 strikes
+[12:22:28] [IV Fetch] Updated IV for 80 strikes
+[12:23:00] [IV Fetch] Updated IV for 80 strikes
+[12:23:32] [IV Fetch] Updated IV for 80 strikes
+[12:24:05] [IV Fetch] Updated IV for 80 strikes
+[12:24:37] [IV Fetch] Updated IV for 80 strikes
+[12:25:09] [IV Fetch] Updated IV for 80 strikes
+[12:25:42] [IV Fetch] Updated IV for 80 strikes
+[12:26:14] [IV Fetch] Updated IV for 80 strikes
+[12:26:46] [IV Fetch] Updated IV for 80 strikes
+[12:27:18] [IV Fetch] Updated IV for 80 strikes
+[12:27:51] [IV Fetch] Updated IV for 80 strikes
+[12:28:23] [IV Fetch] Updated IV for 80 strikes
+[12:28:55] [IV Fetch] Updated IV for 80 strikes
+[12:29:28] [IV Fetch] Updated IV for 80 strikes
+[12:30:00] [IV Fetch] Updated IV for 80 strikes
+[12:30:32] [IV Fetch] Updated IV for 80 strikes
+[12:31:05] [IV Fetch] Updated IV for 80 strikes
+[12:31:37] [IV Fetch] Updated IV for 80 strikes
+[12:32:09] [IV Fetch] Updated IV for 80 strikes
+[12:32:41] [IV Fetch] Updated IV for 80 strikes
+[12:33:14] [IV Fetch] Updated IV for 80 strikes
+[12:33:46] [IV Fetch] Updated IV for 80 strikes
+[12:34:18] [IV Fetch] Updated IV for 80 strikes
+[12:34:51] [IV Fetch] Updated IV for 80 strikes
+[12:35:23] [IV Fetch] Updated IV for 80 strikes
+[12:35:55] [IV Fetch] Updated IV for 80 strikes
+[12:36:28] [IV Fetch] Updated IV for 80 strikes
+[12:37:00] [IV Fetch] Updated IV for 80 strikes
+[12:37:33] [IV Fetch] Updated IV for 80 strikes
+[12:38:05] [IV Fetch] Updated IV for 80 strikes
+[12:38:37] [IV Fetch] Updated IV for 80 strikes
+[12:39:10] [IV Fetch] Updated IV for 80 strikes
+[12:39:42] [IV Fetch] Updated IV for 80 strikes
+[12:40:14] [IV Fetch] Updated IV for 80 strikes
+[12:40:47] [IV Fetch] Updated IV for 80 strikes
+[12:41:19] [IV Fetch] Updated IV for 80 strikes
+[12:41:51] [IV Fetch] Updated IV for 80 strikes
+[12:42:25] [IV Fetch] Updated IV for 80 strikes
+[12:42:57] [IV Fetch] Updated IV for 80 strikes
+[12:43:29] [IV Fetch] Updated IV for 80 strikes
+[12:44:02] [IV Fetch] Updated IV for 80 strikes
+[12:44:34] [IV Fetch] Updated IV for 80 strikes
+[12:45:06] [IV Fetch] Updated IV for 80 strikes
+[12:45:39] [IV Fetch] Updated IV for 80 strikes
+[12:46:11] [IV Fetch] Updated IV for 80 strikes
+[12:46:43] [IV Fetch] Updated IV for 80 strikes
+[12:47:16] [IV Fetch] Updated IV for 80 strikes
+[12:47:48] [IV Fetch] Updated IV for 80 strikes
+[12:48:21] [IV Fetch] Updated IV for 80 strikes
+[12:48:55] [IV Fetch] Updated IV for 80 strikes
+[12:49:27] [IV Fetch] Updated IV for 80 strikes
+[12:49:59] [IV Fetch] Updated IV for 80 strikes
+[12:50:32] [IV Fetch] Updated IV for 80 strikes
+[12:51:04] [IV Fetch] Updated IV for 80 strikes
+[12:51:36] [IV Fetch] Updated IV for 80 strikes
+[12:52:09] [IV Fetch] Updated IV for 80 strikes
+[12:52:41] [IV Fetch] Updated IV for 80 strikes
+[12:53:13] [IV Fetch] Updated IV for 80 strikes
+[12:53:46] [IV Fetch] Updated IV for 80 strikes
+[12:54:18] [IV Fetch] Updated IV for 80 strikes
+[12:54:50] [IV Fetch] Updated IV for 80 strikes
+[12:55:23] [IV Fetch] Updated IV for 80 strikes
+[12:55:55] [IV Fetch] Updated IV for 80 strikes
+[12:56:27] [IV Fetch] Updated IV for 80 strikes
+[12:57:00] [IV Fetch] Updated IV for 80 strikes
+[12:57:32] [IV Fetch] Updated IV for 80 strikes
+[12:58:04] [IV Fetch] Updated IV for 80 strikes
+[12:58:37] [IV Fetch] Updated IV for 80 strikes
+[12:59:09] [IV Fetch] Updated IV for 80 strikes
+[12:59:42] [IV Fetch] Updated IV for 80 strikes
+[13:00:14] [IV Fetch] Updated IV for 80 strikes
+[13:00:46] [IV Fetch] Updated IV for 80 strikes
+[13:01:19] [IV Fetch] Updated IV for 80 strikes
+[13:01:51] [IV Fetch] Updated IV for 80 strikes
+[13:02:23] [IV Fetch] Updated IV for 80 strikes
+[13:02:56] [IV Fetch] Updated IV for 80 strikes
+[13:03:28] [IV Fetch] Updated IV for 80 strikes
+[13:04:00] [IV Fetch] Updated IV for 80 strikes
+[13:04:32] [IV Fetch] Updated IV for 80 strikes
+[13:05:05] [IV Fetch] Updated IV for 80 strikes
+[13:05:37] [IV Fetch] Updated IV for 80 strikes
+[13:06:09] [IV Fetch] Updated IV for 80 strikes
+[13:06:42] [IV Fetch] Updated IV for 80 strikes
+[13:07:14] [IV Fetch] Updated IV for 80 strikes
+[13:07:46] [IV Fetch] Updated IV for 80 strikes
+[13:08:19] [IV Fetch] Updated IV for 80 strikes
+[13:08:51] [IV Fetch] Updated IV for 80 strikes
+[13:09:24] [IV Fetch] Updated IV for 80 strikes
+[13:09:56] [IV Fetch] Updated IV for 80 strikes
+[13:10:28] [IV Fetch] Updated IV for 80 strikes
+[13:11:00] [IV Fetch] Updated IV for 80 strikes
+[13:11:33] [IV Fetch] Updated IV for 80 strikes
+[13:12:05] [IV Fetch] Updated IV for 80 strikes
+[13:12:38] [IV Fetch] Updated IV for 80 strikes
+[13:13:10] [IV Fetch] Updated IV for 80 strikes
+[13:13:42] [IV Fetch] Updated IV for 80 strikes
+[13:14:16] [IV Fetch] Updated IV for 80 strikes
+[13:14:48] [IV Fetch] Updated IV for 80 strikes
+[13:15:20] [IV Fetch] Updated IV for 80 strikes
+[13:15:53] [IV Fetch] Updated IV for 80 strikes
+[13:16:25] [IV Fetch] Updated IV for 80 strikes
+[13:16:57] [IV Fetch] Updated IV for 80 strikes
+[13:17:29] [IV Fetch] Updated IV for 80 strikes
+[13:18:02] [IV Fetch] Updated IV for 80 strikes
+[13:18:34] [IV Fetch] Updated IV for 80 strikes
+[13:19:06] [IV Fetch] Updated IV for 80 strikes
+[13:19:39] [IV Fetch] Updated IV for 80 strikes
+[13:20:11] [IV Fetch] Updated IV for 80 strikes
+[13:20:43] [IV Fetch] Updated IV for 80 strikes
+[13:21:16] [IV Fetch] Updated IV for 80 strikes
+[13:21:48] [IV Fetch] Updated IV for 80 strikes
+[13:22:20] [IV Fetch] Updated IV for 80 strikes
+[13:22:53] [IV Fetch] Updated IV for 80 strikes
+[13:23:25] [IV Fetch] Updated IV for 80 strikes
+[13:23:57] [IV Fetch] Updated IV for 80 strikes
+[13:24:30] [IV Fetch] Updated IV for 80 strikes
+[13:25:02] [IV Fetch] Updated IV for 80 strikes
+[13:25:36] [IV Fetch] Updated IV for 80 strikes
+[13:26:08] [IV Fetch] Updated IV for 80 strikes
+[13:26:40] [IV Fetch] Updated IV for 80 strikes
+[13:27:13] [IV Fetch] Updated IV for 80 strikes
+[13:27:46] [IV Fetch] Updated IV for 80 strikes
+[13:28:18] [IV Fetch] Updated IV for 80 strikes
+[13:28:51] [IV Fetch] Updated IV for 80 strikes
+[13:29:23] [IV Fetch] Updated IV for 80 strikes
+[13:29:55] [IV Fetch] Updated IV for 80 strikes
+[13:30:28] [IV Fetch] Updated IV for 80 strikes
+[13:31:00] [IV Fetch] Updated IV for 80 strikes
+[13:31:32] [IV Fetch] Updated IV for 80 strikes
+[13:32:05] [IV Fetch] Updated IV for 80 strikes
+[13:32:37] [IV Fetch] Updated IV for 80 strikes
+[13:33:09] [IV Fetch] Updated IV for 80 strikes
+[13:33:42] [IV Fetch] Updated IV for 80 strikes
+[13:34:14] [IV Fetch] Updated IV for 80 strikes
+[13:34:46] [IV Fetch] Updated IV for 80 strikes
+[13:35:19] [IV Fetch] Updated IV for 80 strikes
+[13:35:51] [IV Fetch] Updated IV for 80 strikes
+[13:36:23] [IV Fetch] Updated IV for 80 strikes
+[13:36:56] [IV Fetch] Updated IV for 80 strikes
+[13:37:28] [IV Fetch] Updated IV for 80 strikes
+[13:38:00] [IV Fetch] Updated IV for 80 strikes
+[13:38:33] [IV Fetch] Updated IV for 80 strikes
+[13:39:05] [IV Fetch] Updated IV for 80 strikes
+[13:39:37] [IV Fetch] Updated IV for 80 strikes
+[13:40:10] [IV Fetch] Updated IV for 80 strikes
+[13:40:42] [IV Fetch] Updated IV for 80 strikes
+[13:41:14] [IV Fetch] Updated IV for 80 strikes
+[13:41:47] [IV Fetch] Updated IV for 80 strikes
+[13:42:19] [IV Fetch] Updated IV for 80 strikes
+[13:42:51] [IV Fetch] Updated IV for 80 strikes
+[13:43:24] [IV Fetch] Updated IV for 80 strikes
+[13:43:56] [IV Fetch] Updated IV for 80 strikes
+[13:44:28] [IV Fetch] Updated IV for 80 strikes
+[13:45:01] [IV Fetch] Updated IV for 80 strikes
+[13:45:33] [IV Fetch] Updated IV for 80 strikes
+[13:46:05] [IV Fetch] Updated IV for 80 strikes
+[13:46:38] [IV Fetch] Updated IV for 80 strikes
+[13:47:10] [IV Fetch] Updated IV for 80 strikes
+[13:47:43] [IV Fetch] Updated IV for 80 strikes
+[13:48:15] [IV Fetch] Updated IV for 80 strikes
+[13:48:47] [IV Fetch] Updated IV for 80 strikes
+[13:49:20] [IV Fetch] Updated IV for 80 strikes
+[13:49:52] [IV Fetch] Updated IV for 80 strikes
+[13:50:24] [IV Fetch] Updated IV for 80 strikes
+[13:50:57] [IV Fetch] Updated IV for 80 strikes
+[13:51:29] [IV Fetch] Updated IV for 80 strikes
+[13:52:01] [IV Fetch] Updated IV for 80 strikes
+[13:52:34] [IV Fetch] Updated IV for 80 strikes
+[13:53:06] [IV Fetch] Updated IV for 80 strikes
+[13:53:38] [IV Fetch] Updated IV for 80 strikes
+[13:54:11] [IV Fetch] Updated IV for 80 strikes
+[13:54:43] [IV Fetch] Updated IV for 80 strikes
+[13:55:15] [IV Fetch] Updated IV for 80 strikes
+[13:55:48] [IV Fetch] Updated IV for 80 strikes
+[13:56:20] [IV Fetch] Updated IV for 80 strikes
+[13:56:52] [IV Fetch] Updated IV for 80 strikes
+[13:57:25] [IV Fetch] Updated IV for 80 strikes
+[13:57:57] [IV Fetch] Updated IV for 80 strikes
+[13:58:29] [IV Fetch] Updated IV for 80 strikes
+[13:59:01] [IV Fetch] Updated IV for 80 strikes
+[13:59:34] [IV Fetch] Updated IV for 80 strikes
+[14:00:06] [IV Fetch] Updated IV for 80 strikes
+[14:00:38] [IV Fetch] Updated IV for 80 strikes
+[14:01:11] [IV Fetch] Updated IV for 80 strikes
+[14:01:43] [IV Fetch] Updated IV for 80 strikes
+[14:02:15] [IV Fetch] Updated IV for 80 strikes
+[14:02:47] [IV Fetch] Updated IV for 80 strikes
+[14:03:20] [IV Fetch] Updated IV for 80 strikes
+[14:03:52] [IV Fetch] Updated IV for 80 strikes
+[14:04:24] [IV Fetch] Updated IV for 80 strikes
+[14:04:56] [IV Fetch] Updated IV for 80 strikes
+[14:05:29] [IV Fetch] Updated IV for 80 strikes
+[14:06:01] [IV Fetch] Updated IV for 80 strikes
+[14:06:33] [IV Fetch] Updated IV for 80 strikes
+[14:07:08] [IV Fetch] Updated IV for 80 strikes
+[14:07:42] [IV Fetch] Updated IV for 80 strikes
+[14:08:15] [IV Fetch] Updated IV for 80 strikes
+[14:08:49] [IV Fetch] Updated IV for 80 strikes
+[14:09:10] [IV Fetch] No data - Market may be closed
+[14:09:40] [IV Fetch] Resumed - Market data available
+[14:09:59] [IV Fetch] Updated IV for 80 strikes
+[14:10:31] [IV Fetch] Updated IV for 80 strikes
+[14:11:04] [IV Fetch] Updated IV for 80 strikes
+[14:11:36] [IV Fetch] Updated IV for 80 strikes
+[14:12:08] [IV Fetch] Updated IV for 80 strikes
+[14:12:41] [IV Fetch] Updated IV for 80 strikes
+[14:13:13] [IV Fetch] Updated IV for 80 strikes
+[14:13:45] [IV Fetch] Updated IV for 80 strikes
+[14:14:18] [IV Fetch] Updated IV for 80 strikes
+[14:14:53] [IV Fetch] Updated IV for 80 strikes
+[14:15:25] [IV Fetch] Updated IV for 80 strikes
+[14:15:58] [IV Fetch] Updated IV for 80 strikes
+[14:16:30] [IV Fetch] Updated IV for 80 strikes
+[14:17:02] [IV Fetch] Updated IV for 80 strikes
+[14:17:35] [IV Fetch] Updated IV for 80 strikes
+[14:18:07] [IV Fetch] Updated IV for 80 strikes
+[14:18:39] [IV Fetch] Updated IV for 80 strikes
+[14:19:12] [IV Fetch] Updated IV for 80 strikes
+[14:19:44] [IV Fetch] Updated IV for 80 strikes
+[14:20:16] [IV Fetch] Updated IV for 80 strikes
+[14:20:49] [IV Fetch] Updated IV for 80 strikes
+[14:21:21] [IV Fetch] Updated IV for 80 strikes
+[14:21:53] [IV Fetch] Updated IV for 80 strikes
+[14:22:26] [IV Fetch] Updated IV for 80 strikes
+[14:22:58] [IV Fetch] Updated IV for 80 strikes
+[14:23:30] [IV Fetch] Updated IV for 80 strikes
+[14:24:02] [IV Fetch] Updated IV for 80 strikes
+[14:24:35] [IV Fetch] Updated IV for 80 strikes
+[14:25:07] [IV Fetch] Updated IV for 80 strikes
+[14:25:39] [IV Fetch] Updated IV for 80 strikes
+[14:26:12] [IV Fetch] Updated IV for 80 strikes
+[14:26:44] [IV Fetch] Updated IV for 80 strikes
+[14:27:16] [IV Fetch] Updated IV for 80 strikes
+[14:27:49] [IV Fetch] Updated IV for 80 strikes
+[14:28:21] [IV Fetch] Updated IV for 80 strikes
+[14:28:53] [IV Fetch] Updated IV for 80 strikes
+[14:29:26] [IV Fetch] Updated IV for 80 strikes
+[14:29:58] [IV Fetch] Updated IV for 80 strikes
+[14:30:30] [IV Fetch] Updated IV for 80 strikes
+[14:31:02] [IV Fetch] Updated IV for 80 strikes
+[14:31:34] [IV Fetch] Updated IV for 80 strikes
+[14:32:07] [IV Fetch] Updated IV for 80 strikes
+[14:32:39] [IV Fetch] Updated IV for 80 strikes
+[14:33:11] [IV Fetch] Updated IV for 80 strikes
+[14:33:44] [IV Fetch] Updated IV for 80 strikes
+[14:34:16] [IV Fetch] Updated IV for 80 strikes
+[14:34:48] [IV Fetch] Updated IV for 80 strikes
+[14:35:21] [IV Fetch] Updated IV for 80 strikes
+[14:35:53] [IV Fetch] Updated IV for 80 strikes
+[14:36:25] [IV Fetch] Updated IV for 80 strikes
+[14:36:58] [IV Fetch] Updated IV for 80 strikes
+[14:37:30] [IV Fetch] Updated IV for 80 strikes
+[14:38:02] [IV Fetch] Updated IV for 80 strikes
+[14:38:35] [IV Fetch] Updated IV for 80 strikes
+[14:39:07] [IV Fetch] Updated IV for 80 strikes
+[14:39:39] [IV Fetch] Updated IV for 80 strikes
+[14:40:11] [IV Fetch] Updated IV for 80 strikes
+[14:40:44] [IV Fetch] Updated IV for 80 strikes
+[14:41:16] [IV Fetch] Updated IV for 80 strikes
+[14:41:48] [IV Fetch] Updated IV for 80 strikes
+[14:42:21] [IV Fetch] Updated IV for 80 strikes
+[14:42:53] [IV Fetch] Updated IV for 80 strikes
+[14:43:25] [IV Fetch] Updated IV for 80 strikes
+[14:43:58] [IV Fetch] Updated IV for 80 strikes
+[14:44:30] [IV Fetch] Updated IV for 80 strikes
+[14:45:02] [IV Fetch] Updated IV for 80 strikes
+[14:45:35] [IV Fetch] Updated IV for 80 strikes
+[14:46:07] [IV Fetch] Updated IV for 80 strikes
+[14:46:39] [IV Fetch] Updated IV for 80 strikes
+[14:47:11] [IV Fetch] Updated IV for 80 strikes
+[14:47:45] [IV Fetch] Updated IV for 80 strikes
+[14:48:17] [IV Fetch] Updated IV for 80 strikes
+[14:48:49] [IV Fetch] Updated IV for 80 strikes
+[14:49:22] [IV Fetch] Updated IV for 80 strikes
+[14:49:54] [IV Fetch] Updated IV for 80 strikes
+[14:50:26] [IV Fetch] Updated IV for 80 strikes
+[14:50:59] [IV Fetch] Updated IV for 80 strikes
+[14:51:31] [IV Fetch] Updated IV for 80 strikes
+[14:52:03] [IV Fetch] Updated IV for 80 strikes
+[14:52:35] [IV Fetch] Updated IV for 80 strikes
+[14:53:08] [IV Fetch] Updated IV for 80 strikes
+[14:53:40] [IV Fetch] Updated IV for 80 strikes
+[14:54:12] [IV Fetch] Updated IV for 80 strikes
+[14:54:45] [IV Fetch] Updated IV for 80 strikes
+[14:55:17] [IV Fetch] Updated IV for 80 strikes
+[14:55:49] [IV Fetch] Updated IV for 80 strikes
+[14:56:22] [IV Fetch] Updated IV for 80 strikes
+[14:56:54] [IV Fetch] Updated IV for 80 strikes
+[14:57:27] [IV Fetch] Updated IV for 80 strikes
+[14:57:59] [IV Fetch] Updated IV for 80 strikes
+[14:58:31] [IV Fetch] Updated IV for 80 strikes
+[14:59:04] [IV Fetch] Updated IV for 80 strikes
+[14:59:36] [IV Fetch] Updated IV for 80 strikes
+[15:00:08] [IV Fetch] Updated IV for 80 strikes
+[15:00:41] [IV Fetch] Updated IV for 80 strikes
+[15:01:13] [IV Fetch] Updated IV for 80 strikes
+[15:01:46] [IV Fetch] Updated IV for 80 strikes
+[15:02:18] [IV Fetch] Updated IV for 80 strikes
+[15:02:50] [IV Fetch] Updated IV for 80 strikes
+[15:03:23] [IV Fetch] Updated IV for 80 strikes
+[15:03:55] [IV Fetch] Updated IV for 80 strikes
+[15:04:27] [IV Fetch] Updated IV for 80 strikes
+[15:05:00] [IV Fetch] Updated IV for 80 strikes
+[15:05:32] [IV Fetch] Updated IV for 80 strikes
+[15:06:05] [IV Fetch] Updated IV for 80 strikes
+[15:06:37] [IV Fetch] Updated IV for 80 strikes
+[15:07:09] [IV Fetch] Updated IV for 80 strikes
+[15:07:42] [IV Fetch] Updated IV for 80 strikes
+[15:08:14] [IV Fetch] Updated IV for 80 strikes
+[15:08:46] [IV Fetch] Updated IV for 80 strikes
+[15:09:19] [IV Fetch] Updated IV for 80 strikes
+[15:09:51] [IV Fetch] Updated IV for 80 strikes
+[15:10:23] [IV Fetch] Updated IV for 80 strikes
+[15:10:56] [IV Fetch] Updated IV for 80 strikes
+[15:11:29] [IV Fetch] Updated IV for 80 strikes
+[15:12:01] [IV Fetch] Updated IV for 80 strikes
+[15:12:33] [IV Fetch] Updated IV for 80 strikes
+[15:13:05] [IV Fetch] Updated IV for 80 strikes
+[15:13:38] [IV Fetch] Updated IV for 80 strikes
+[15:14:10] [IV Fetch] Updated IV for 80 strikes
+[15:14:42] [IV Fetch] Updated IV for 80 strikes
+[15:15:14] [IV Fetch] Updated IV for 80 strikes
+[15:15:46] [IV Fetch] Updated IV for 80 strikes
+[15:16:19] [IV Fetch] Updated IV for 80 strikes
+[15:16:51] [IV Fetch] Updated IV for 80 strikes
+[15:17:23] [IV Fetch] Updated IV for 80 strikes
+[15:17:55] [IV Fetch] Updated IV for 80 strikes
+[15:18:28] [IV Fetch] Updated IV for 80 strikes
+[15:19:00] [IV Fetch] Updated IV for 80 strikes
+[15:19:32] [IV Fetch] Updated IV for 80 strikes
+[15:20:05] [IV Fetch] Updated IV for 80 strikes
+[15:20:37] [IV Fetch] Updated IV for 80 strikes
+[15:21:10] [IV Fetch] Updated IV for 80 strikes
+[15:21:42] [IV Fetch] Updated IV for 80 strikes
+[15:22:14] [IV Fetch] Updated IV for 80 strikes
+[15:22:47] [IV Fetch] Updated IV for 80 strikes
+[15:23:19] [IV Fetch] Updated IV for 80 strikes
+[15:23:51] [IV Fetch] Updated IV for 80 strikes
+[15:24:24] [IV Fetch] Updated IV for 80 strikes
+[15:24:56] [IV Fetch] Updated IV for 80 strikes
+[15:25:28] [IV Fetch] Updated IV for 80 strikes
+[15:26:01] [IV Fetch] Updated IV for 80 strikes
+[15:26:33] [IV Fetch] Updated IV for 80 strikes
+[15:27:05] [IV Fetch] Updated IV for 80 strikes
+[15:27:38] [IV Fetch] Updated IV for 80 strikes
+[15:28:10] [IV Fetch] Updated IV for 80 strikes
+[15:28:42] [IV Fetch] Updated IV for 80 strikes
+[15:29:14] [IV Fetch] Updated IV for 80 strikes
+[15:29:47] [IV Fetch] Updated IV for 80 strikes
+[15:30:19] [IV Fetch] Updated IV for 80 strikes
+[15:30:51] [IV Fetch] Updated IV for 80 strikes
+[15:31:23] [IV Fetch] Updated IV for 80 strikes
+[15:31:56] [IV Fetch] Updated IV for 80 strikes
+[15:32:28] [IV Fetch] Updated IV for 80 strikes
+[15:33:00] [IV Fetch] Updated IV for 80 strikes
+[15:33:33] [IV Fetch] Updated IV for 80 strikes
+[15:34:05] [IV Fetch] Updated IV for 80 strikes
+[15:34:37] [IV Fetch] Updated IV for 80 strikes
+[15:35:09] [IV Fetch] Updated IV for 80 strikes
+[15:35:42] [IV Fetch] Updated IV for 80 strikes
+[15:36:14] [IV Fetch] Updated IV for 80 strikes
+[15:36:47] [IV Fetch] Updated IV for 80 strikes
+[15:37:19] [IV Fetch] Updated IV for 80 strikes
+[15:37:51] [IV Fetch] Updated IV for 80 strikes
+[15:38:24] [IV Fetch] Updated IV for 80 strikes
+[15:38:56] [IV Fetch] Updated IV for 80 strikes
+[15:39:28] [IV Fetch] Updated IV for 80 strikes
+[15:40:01] [IV Fetch] Updated IV for 80 strikes
+[15:40:33] [IV Fetch] Updated IV for 80 strikes
+[15:41:06] [IV Fetch] Updated IV for 80 strikes
+[15:41:38] [IV Fetch] Updated IV for 80 strikes
+[15:42:11] [IV Fetch] Updated IV for 80 strikes
+[15:42:43] [IV Fetch] Updated IV for 80 strikes
+[15:43:15] [IV Fetch] Updated IV for 80 strikes
+[15:43:48] [IV Fetch] Updated IV for 80 strikes
+[15:44:20] [IV Fetch] Updated IV for 80 strikes
+[15:44:53] [IV Fetch] Updated IV for 80 strikes
+[15:45:25] [IV Fetch] Updated IV for 80 strikes
+[15:45:57] [IV Fetch] Updated IV for 80 strikes
+[15:46:30] [IV Fetch] Updated IV for 80 strikes
+[15:47:02] [IV Fetch] Updated IV for 80 strikes
+[15:47:35] [IV Fetch] Updated IV for 80 strikes
+[15:48:07] [IV Fetch] Updated IV for 80 strikes
+[15:48:40] [IV Fetch] Updated IV for 80 strikes
+[15:49:12] [IV Fetch] Updated IV for 80 strikes
+[15:49:44] [IV Fetch] Updated IV for 80 strikes
+[15:50:17] [IV Fetch] Updated IV for 80 strikes
+[15:50:49] [IV Fetch] Updated IV for 80 strikes
+[15:51:22] [IV Fetch] Updated IV for 80 strikes
+[15:51:54] [IV Fetch] Updated IV for 80 strikes
+[15:52:27] [IV Fetch] Updated IV for 80 strikes
+[15:52:59] [IV Fetch] Updated IV for 80 strikes
+[15:53:32] [IV Fetch] Updated IV for 80 strikes
+[15:54:04] [IV Fetch] Updated IV for 80 strikes
+[15:54:36] [IV Fetch] Updated IV for 80 strikes
+[15:55:09] [IV Fetch] Updated IV for 80 strikes
+[15:55:41] [IV Fetch] Updated IV for 80 strikes
+[15:56:14] [IV Fetch] Updated IV for 80 strikes
+[15:56:46] [IV Fetch] Updated IV for 80 strikes
+[15:57:19] [IV Fetch] Updated IV for 80 strikes
+[15:57:51] [IV Fetch] Updated IV for 80 strikes
+[15:58:23] [IV Fetch] Updated IV for 80 strikes
+[15:58:56] [IV Fetch] Updated IV for 80 strikes
+[15:59:28] [IV Fetch] Updated IV for 80 strikes
+[16:00:01] [IV Fetch] Updated IV for 80 strikes
+[16:00:33] [IV Fetch] Updated IV for 80 strikes
+[16:01:06] [IV Fetch] Updated IV for 80 strikes
+[16:01:38] [IV Fetch] Updated IV for 80 strikes
+[16:02:11] [IV Fetch] Updated IV for 80 strikes
+[16:02:43] [IV Fetch] Updated IV for 80 strikes
+[16:03:15] [IV Fetch] Updated IV for 80 strikes
+[16:03:48] [IV Fetch] Updated IV for 80 strikes
+[16:04:21] [IV Fetch] Updated IV for 80 strikes
+[16:04:53] [IV Fetch] Updated IV for 80 strikes
+[16:05:25] [IV Fetch] Updated IV for 80 strikes
+[16:05:58] [IV Fetch] Updated IV for 80 strikes
+[16:06:30] [IV Fetch] Updated IV for 80 strikes
+[16:07:03] [IV Fetch] Updated IV for 80 strikes
+[16:07:35] [IV Fetch] Updated IV for 80 strikes
+[16:08:08] [IV Fetch] Updated IV for 80 strikes
+[16:08:40] [IV Fetch] Updated IV for 80 strikes
+[16:09:13] [IV Fetch] Updated IV for 80 strikes
+[16:09:45] [IV Fetch] Updated IV for 80 strikes
+[16:10:12] [WS] Closed
+[16:10:12] [WS] Reconnecting in 5s...
+[16:10:17] [WS] Connected!
+[16:10:17] [WS] Subscribed 63 NFO tokens
+[16:10:17] [WS] Subscribed NIFTY Spot
+[16:10:18] [IV Fetch] Updated IV for 80 strikes
+[16:10:50] [IV Fetch] Updated IV for 80 strikes
+[16:11:23] [IV Fetch] Updated IV for 80 strikes
+[16:11:55] [IV Fetch] Updated IV for 80 strikes
+[16:12:17] [WS] Closed
+[16:12:17] [WS] Reconnecting in 5s...
+[16:12:22] [WS] Connected!
+[16:12:22] [WS] Subscribed 63 NFO tokens
+[16:12:22] [WS] Subscribed NIFTY Spot
+[16:12:28] [IV Fetch] Updated IV for 80 strikes
+[16:13:00] [IV Fetch] Updated IV for 80 strikes
+[16:13:33] [IV Fetch] Updated IV for 80 strikes
+[16:14:05] [IV Fetch] Updated IV for 80 strikes
+[16:14:22] [WS] Closed
+[16:14:22] [WS] Reconnecting in 5s...
+[16:14:27] [WS] Connected!
+[16:14:27] [WS] Subscribed 63 NFO tokens
+[16:14:27] [WS] Subscribed NIFTY Spot
+[16:14:37] [IV Fetch] Updated IV for 80 strikes
+[16:15:10] [IV Fetch] Updated IV for 80 strikes
+[16:15:42] [IV Fetch] Updated IV for 80 strikes
+[16:16:15] [IV Fetch] Updated IV for 80 strikes
+[16:16:27] [WS] Closed
+[16:16:27] [WS] Reconnecting in 5s...
+[16:16:32] [WS] Connected!
+[16:16:32] [WS] Subscribed 63 NFO tokens
+[16:16:32] [WS] Subscribed NIFTY Spot
+[16:16:47] [IV Fetch] Updated IV for 80 strikes
+[16:17:20] [IV Fetch] Updated IV for 80 strikes
+[16:17:52] [IV Fetch] Updated IV for 80 strikes
+[16:22:03] [IV Fetch] No data - Market may be closed
+[17:40:47] [IV Fetch] Resumed - Market data available
+[18:18:43] [IV Fetch] Updated IV for 80 strikes
+[18:24:44] [IV Fetch] Updated IV for 80 strikes
+[18:24:46] Server stopped.
+[22:03:40] ============================================================
+[22:03:40]                      NIFTY DATA SERVER                      
+[22:03:40] ============================================================
+[22:03:41] Spot: 26328.55
+[22:03:41] ATM: 26350
+[22:03:49] Expiry: 06JAN2026
+[22:03:49] Futures: NIFTY27JAN26FUT (49229)
+[22:03:49] Options: 31 CE + 31 PE
+[22:03:49] Total tokens: 64
+[22:03:49] Starting WebSocket...
+[22:03:49] [WS] Connected!
+[22:03:49] [WS] Subscribed 63 NFO tokens
+[22:03:49] [WS] Subscribed NIFTY Spot
+[22:03:52] Starting IV Fetch thread (Greeks calculated on tick)...
+[22:03:52] [IV Fetch] Thread started (interval: 1.5s) - Greeks calculated on each tick
+[22:03:52] ============================================================
+[22:03:52]            SERVER RUNNING: http://127.0.0.1:1212            
+[22:03:52] ============================================================
+[22:03:52] Endpoints:
+[22:03:52]   /health       - Health check
+[22:03:52]   /spot         - NIFTY spot
+[22:03:52]   /futures      - NIFTY futures + depth
+[22:03:52]   /options      - All options by strike
+[22:03:52]   /options/24000- Specific strike
+[22:03:52]   /greeks       - Greeks (real-time, calculated on tick)
+[22:03:52]   /greeks/24000 - Greeks for strike
+[22:03:52]   /tick         - Latest tick
+[22:03:52]   /all          - All data
+[22:03:52]   /status       - Server status
+[22:03:52]   /meta         - Expiry, ATM, strikes
+[22:03:52] ============================================================
+[22:04:23] [IV Fetch] Updated IV for 80 strikes
+[22:04:27] Server stopped.

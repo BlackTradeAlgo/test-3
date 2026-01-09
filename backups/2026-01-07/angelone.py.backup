@@ -1,0 +1,338 @@
+"""
+Angel One Broker Connection
+Login, token loading, and data parsing functions.
+"""
+
+import pyotp
+import json
+import struct
+import os
+import requests
+from datetime import datetime
+from SmartApi import SmartConnect
+
+from config.settings import (
+    NIFTY_TOKEN,
+    NIFTY_LOT_SIZE,
+    STRIKE_INTERVAL,
+    NUM_STRIKES,
+    TOKEN_FILE_PATH,
+    TOKEN_DOWNLOAD_URL,
+    TOKEN_MAX_AGE_HOURS
+)
+
+# =============================================================================
+# CREDENTIALS
+# =============================================================================
+
+CREDENTIALS = {
+    "client_id": "H124854",
+    "password": "4794",
+    "api_key": "5dZpj3Dg",
+    "totp_secret": "L2AAG25BMVUICSO52GIMMHBPOE",
+}
+
+
+# =============================================================================
+# LOGIN & AUTHENTICATION
+# =============================================================================
+
+def login():
+    """Login to Angel One and return SmartConnect object with tokens"""
+    print("Logging in to Angel One...")
+
+    totp = pyotp.TOTP(CREDENTIALS["totp_secret"]).now()
+    obj = SmartConnect(api_key=CREDENTIALS["api_key"])
+
+    data = obj.generateSession(
+        clientCode=CREDENTIALS["client_id"],
+        password=CREDENTIALS["password"],
+        totp=totp
+    )
+
+    if data['status']:
+        print("Login successful!")
+        return obj, data['data']['jwtToken'], obj.getfeedToken()
+    else:
+        print(f"Login failed: {data}")
+        return None, None, None
+
+
+def get_nifty_spot(obj):
+    """Get current NIFTY spot price"""
+    try:
+        ltp_data = obj.ltpData(
+            exchange="NSE",
+            tradingsymbol="NIFTY",
+            symboltoken=NIFTY_TOKEN
+        )
+        if ltp_data['status']:
+            return ltp_data['data']['ltp']
+    except Exception as e:
+        print(f"Error getting NIFTY spot: {e}")
+    return None
+
+
+def calculate_atm_strike(spot):
+    """Calculate ATM strike based on spot price"""
+    return round(spot / STRIKE_INTERVAL) * STRIKE_INTERVAL
+
+
+# =============================================================================
+# TOKEN LOADING
+# =============================================================================
+
+def load_all_tokens():
+    """Load all tokens from file or download fresh"""
+    try:
+        if os.path.exists(TOKEN_FILE_PATH):
+            with open(TOKEN_FILE_PATH, 'r') as f:
+                return json.load(f)
+    except:
+        pass
+
+    print("Downloading token file...")
+    response = requests.get(TOKEN_DOWNLOAD_URL, timeout=120)
+    tokens = response.json()
+
+    # Save for future use
+    try:
+        with open(TOKEN_FILE_PATH, 'w') as f:
+            json.dump(tokens, f)
+        print(f"Saved tokens to: {TOKEN_FILE_PATH}")
+    except:
+        pass
+
+    return tokens
+
+
+def is_token_file_stale(max_age_hours=TOKEN_MAX_AGE_HOURS):
+    """Check if token file needs refresh"""
+    if not os.path.exists(TOKEN_FILE_PATH):
+        return True
+
+    import time
+    file_mtime = os.path.getmtime(TOKEN_FILE_PATH)
+    file_age_hours = (time.time() - file_mtime) / 3600
+
+    return file_age_hours > max_age_hours
+
+
+def load_tokens_with_refresh():
+    """Load tokens, refresh if stale"""
+    if is_token_file_stale():
+        print("Token file is stale, downloading fresh...")
+        try:
+            response = requests.get(TOKEN_DOWNLOAD_URL, timeout=120)
+            tokens = response.json()
+            with open(TOKEN_FILE_PATH, 'w') as f:
+                json.dump(tokens, f)
+            print(f"Downloaded {len(tokens)} tokens")
+            return tokens
+        except Exception as e:
+            print(f"Download failed: {e}, using existing file")
+
+    return load_all_tokens()
+
+
+# =============================================================================
+# EXPIRY & FUTURES
+# =============================================================================
+
+def get_current_expiry(all_tokens):
+    """Get nearest NIFTY weekly expiry"""
+    nifty_opts = [t for t in all_tokens
+                  if t.get('exch_seg') == 'NFO'
+                  and 'NIFTY' in t.get('symbol', '')
+                  and t.get('instrumenttype') == 'OPTIDX'
+                  and 'BANKNIFTY' not in t.get('symbol', '')]
+
+    expiries = set(t.get('expiry', '') for t in nifty_opts)
+
+    today = datetime.now()
+    nearest_expiry = None
+    min_days = 999
+
+    for exp in expiries:
+        try:
+            exp_date = datetime.strptime(exp, '%d%b%Y').replace(hour=15, minute=30)
+            time_diff = (exp_date - today).total_seconds()
+            days = (exp_date.date() - today.date()).days
+
+            if time_diff >= 0 and days < min_days:
+                min_days = days
+                nearest_expiry = exp
+        except:
+            continue
+
+    return nearest_expiry
+
+
+def get_nearest_futures_token(all_tokens):
+    """Get nearest NIFTY futures token and symbol"""
+    nifty_fut = [t for t in all_tokens
+                 if t.get('exch_seg') == 'NFO'
+                 and t.get('symbol', '').startswith('NIFTY')
+                 and t.get('instrumenttype') == 'FUTIDX'
+                 and 'BANKNIFTY' not in t.get('symbol', '')
+                 and 'FINNIFTY' not in t.get('symbol', '')
+                 and 'MIDCPNIFTY' not in t.get('symbol', '')
+                 and 'NIFTYNXT' not in t.get('symbol', '')]
+
+    today = datetime.now()
+    valid_futures = []
+
+    for t in nifty_fut:
+        try:
+            exp_date = datetime.strptime(t.get('expiry', ''), '%d%b%Y').replace(hour=15, minute=30)
+            if exp_date >= today:
+                valid_futures.append((exp_date, t))
+        except:
+            pass
+
+    if valid_futures:
+        valid_futures.sort(key=lambda x: x[0])
+        nearest = valid_futures[0][1]
+        return nearest.get('token'), nearest.get('symbol')
+
+    return None, None
+
+
+# =============================================================================
+# OPTION TOKENS
+# =============================================================================
+
+def load_option_tokens(all_tokens, expiry, atm_strike, num_strikes=NUM_STRIKES):
+    """Load option tokens for ATM ± num_strikes"""
+
+    # Generate strikes
+    strikes = []
+    for i in range(-num_strikes, num_strikes + 1):
+        strikes.append(atm_strike + (i * STRIKE_INTERVAL))
+
+    option_tokens = {'CE': {}, 'PE': {}}
+
+    for token in all_tokens:
+        if token.get('exch_seg') != 'NFO':
+            continue
+        if token.get('instrumenttype') != 'OPTIDX':
+            continue
+
+        symbol = token.get('symbol', '')
+        if not symbol.startswith('NIFTY') or 'BANKNIFTY' in symbol:
+            continue
+
+        if token.get('expiry', '') != expiry:
+            continue
+
+        try:
+            strike_str = token.get('strike', '0')
+            strike = int(float(strike_str) / 100)
+
+            if strike in strikes:
+                if symbol.endswith('CE'):
+                    option_tokens['CE'][strike] = {
+                        'token': token['token'],
+                        'symbol': symbol
+                    }
+                elif symbol.endswith('PE'):
+                    option_tokens['PE'][strike] = {
+                        'token': token['token'],
+                        'symbol': symbol
+                    }
+        except:
+            continue
+
+    return option_tokens, strikes
+
+
+# =============================================================================
+# WEBSOCKET PACKET PARSING
+# =============================================================================
+
+def parse_best_5_data(data):
+    """Parse Best 5 Bid/Ask from binary data"""
+    bids = []
+    asks = []
+    bid_qty = []
+    ask_qty = []
+
+    try:
+        for i in range(10):
+            offset = i * 20
+            if offset + 20 > len(data):
+                break
+
+            flag = struct.unpack('<H', data[offset:offset+2])[0]
+            qty = struct.unpack('<q', data[offset+2:offset+10])[0]
+            price = struct.unpack('<q', data[offset+10:offset+18])[0] / 100
+
+            if flag == 0:  # Ask
+                asks.append(price)
+                ask_qty.append(qty)
+            else:  # Bid
+                bids.append(price)
+                bid_qty.append(qty)
+    except:
+        pass
+
+    return {'bids': bids, 'asks': asks, 'bid_qty': bid_qty, 'ask_qty': ask_qty}
+
+
+def parse_snapquote_packet(data):
+    """Parse SnapQuote mode binary packet (mode 3)"""
+    try:
+        if len(data) < 155:
+            return None
+
+        token = data[2:27].decode('utf-8').strip('\x00')
+        ltp = struct.unpack('<q', data[43:51])[0] / 100
+        ltq = struct.unpack('<q', data[51:59])[0]
+        atp = struct.unpack('<q', data[59:67])[0] / 100
+        volume = struct.unpack('<q', data[67:75])[0]
+        total_buy_qty = struct.unpack('<q', data[75:83])[0]
+        total_sell_qty = struct.unpack('<q', data[83:91])[0]
+        open_price = struct.unpack('<q', data[91:99])[0] / 100
+        high = struct.unpack('<q', data[99:107])[0] / 100
+        low = struct.unpack('<q', data[107:115])[0] / 100
+        close = struct.unpack('<q', data[115:123])[0] / 100
+        oi = struct.unpack('<q', data[131:139])[0]
+
+        best_5 = {'bids': [], 'asks': [], 'bid_qty': [], 'ask_qty': []}
+        if len(data) >= 347:
+            best_5 = parse_best_5_data(data[147:347])
+
+        return {
+            'token': token,
+            'ltp': ltp,
+            'ltq': ltq,
+            'atp': atp,
+            'volume': volume,
+            'total_buy_qty': total_buy_qty,
+            'total_sell_qty': total_sell_qty,
+            'open': open_price,
+            'high': high,
+            'low': low,
+            'close': close,
+            'oi': oi,
+            'best_bids': best_5['bids'],
+            'best_asks': best_5['asks'],
+            'bid_qty': best_5['bid_qty'],
+            'ask_qty': best_5['ask_qty']
+        }
+    except Exception as e:
+        return None
+
+
+def parse_ltp_packet(data):
+    """Parse LTP mode binary packet (mode 1)"""
+    try:
+        if len(data) < 51:
+            return None
+
+        token = data[2:27].decode('utf-8').strip('\x00')
+        ltp = struct.unpack('<q', data[43:51])[0] / 100
+
+        return {'token': token, 'ltp': ltp}
+    except:
+        return None
